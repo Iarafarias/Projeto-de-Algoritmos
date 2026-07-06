@@ -1,0 +1,25 @@
+{
+  "python_version": "3.12.10",
+  "timer": "perf_counter",
+  "repeticoes": 10,
+  "instancias_por_grupo": 5,
+  "grupos": {
+    "I1": 100
+  },
+  "summary": {
+    "total_execucoes": 100,
+    "execucoes_sucesso": 100,
+    "execucoes_falha": 0
+  },
+  "post_validation_errors": [],
+  "exports": {
+    "dynamic_programming": {
+      "json": "src\\dados\\resultados\\benchmark\\dynamic_programming\\execucoes.json",
+      "csv": "src\\dados\\resultados\\benchmark\\dynamic_programming\\execucoes.csv"
+    },
+    "greedy": {
+      "json": "src\\dados\\resultados\\benchmark\\greedy\\execucoes.json",
+      "csv": "src\\dados\\resultados\\benchmark\\greedy\\execucoes.csv"
+    }
+  }
+}

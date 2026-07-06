@@ -1,0 +1,6008 @@
+{
+  "identificador": "I3_instance_05",
+  "seed": 3305,
+  "quantidade_itens": 1000,
+  "capacidade_mochila": 50000,
+  "itens": [
+    {
+      "id": 1,
+      "peso": 65,
+      "valor": 17,
+      "razao_valor_peso": 0.26153846153846155
+    },
+    {
+      "id": 2,
+      "peso": 93,
+      "valor": 29,
+      "razao_valor_peso": 0.3118279569892473
+    },
+    {
+      "id": 3,
+      "peso": 40,
+      "valor": 76,
+      "razao_valor_peso": 1.9
+    },
+    {
+      "id": 4,
+      "peso": 48,
+      "valor": 8,
+      "razao_valor_peso": 0.16666666666666666
+    },
+    {
+      "id": 5,
+      "peso": 68,
+      "valor": 25,
+      "razao_valor_peso": 0.36764705882352944
+    },
+    {
+      "id": 6,
+      "peso": 7,
+      "valor": 35,
+      "razao_valor_peso": 5.0
+    },
+    {
+      "id": 7,
+      "peso": 17,
+      "valor": 36,
+      "razao_valor_peso": 2.1176470588235294
+    },
+    {
+      "id": 8,
+      "peso": 32,
+      "valor": 15,
+      "razao_valor_peso": 0.46875
+    },
+    {
+      "id": 9,
+      "peso": 65,
+      "valor": 74,
+      "razao_valor_peso": 1.1384615384615384
+    },
+    {
+      "id": 10,
+      "peso": 23,
+      "valor": 57,
+      "razao_valor_peso": 2.4782608695652173
+    },
+    {
+      "id": 11,
+      "peso": 22,
+      "valor": 93,
+      "razao_valor_peso": 4.2272727272727275
+    },
+    {
+      "id": 12,
+      "peso": 13,
+      "valor": 83,
+      "razao_valor_peso": 6.384615384615385
+    },
+    {
+      "id": 13,
+      "peso": 52,
+      "valor": 90,
+      "razao_valor_peso": 1.7307692307692308
+    },
+    {
+      "id": 14,
+      "peso": 27,
+      "valor": 47,
+      "razao_valor_peso": 1.7407407407407407
+    },
+    {
+      "id": 15,
+      "peso": 32,
+      "valor": 83,
+      "razao_valor_peso": 2.59375
+    },
+    {
+      "id": 16,
+      "peso": 28,
+      "valor": 36,
+      "razao_valor_peso": 1.2857142857142858
+    },
+    {
+      "id": 17,
+      "peso": 57,
+      "valor": 33,
+      "razao_valor_peso": 0.5789473684210527
+    },
+    {
+      "id": 18,
+      "peso": 80,
+      "valor": 47,
+      "razao_valor_peso": 0.5875
+    },
+    {
+      "id": 19,
+      "peso": 32,
+      "valor": 32,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 20,
+      "peso": 36,
+      "valor": 20,
+      "razao_valor_peso": 0.5555555555555556
+    },
+    {
+      "id": 21,
+      "peso": 3,
+      "valor": 79,
+      "razao_valor_peso": 26.333333333333332
+    },
+    {
+      "id": 22,
+      "peso": 99,
+      "valor": 23,
+      "razao_valor_peso": 0.23232323232323232
+    },
+    {
+      "id": 23,
+      "peso": 77,
+      "valor": 61,
+      "razao_valor_peso": 0.7922077922077922
+    },
+    {
+      "id": 24,
+      "peso": 54,
+      "valor": 32,
+      "razao_valor_peso": 0.5925925925925926
+    },
+    {
+      "id": 25,
+      "peso": 43,
+      "valor": 73,
+      "razao_valor_peso": 1.697674418604651
+    },
+    {
+      "id": 26,
+      "peso": 15,
+      "valor": 32,
+      "razao_valor_peso": 2.1333333333333333
+    },
+    {
+      "id": 27,
+      "peso": 81,
+      "valor": 100,
+      "razao_valor_peso": 1.2345679012345678
+    },
+    {
+      "id": 28,
+      "peso": 27,
+      "valor": 26,
+      "razao_valor_peso": 0.9629629629629629
+    },
+    {
+      "id": 29,
+      "peso": 59,
+      "valor": 86,
+      "razao_valor_peso": 1.4576271186440677
+    },
+    {
+      "id": 30,
+      "peso": 99,
+      "valor": 76,
+      "razao_valor_peso": 0.7676767676767676
+    },
+    {
+      "id": 31,
+      "peso": 20,
+      "valor": 13,
+      "razao_valor_peso": 0.65
+    },
+    {
+      "id": 32,
+      "peso": 85,
+      "valor": 49,
+      "razao_valor_peso": 0.5764705882352941
+    },
+    {
+      "id": 33,
+      "peso": 93,
+      "valor": 48,
+      "razao_valor_peso": 0.5161290322580645
+    },
+    {
+      "id": 34,
+      "peso": 3,
+      "valor": 69,
+      "razao_valor_peso": 23.0
+    },
+    {
+      "id": 35,
+      "peso": 68,
+      "valor": 24,
+      "razao_valor_peso": 0.35294117647058826
+    },
+    {
+      "id": 36,
+      "peso": 58,
+      "valor": 4,
+      "razao_valor_peso": 0.06896551724137931
+    },
+    {
+      "id": 37,
+      "peso": 7,
+      "valor": 41,
+      "razao_valor_peso": 5.857142857142857
+    },
+    {
+      "id": 38,
+      "peso": 11,
+      "valor": 100,
+      "razao_valor_peso": 9.090909090909092
+    },
+    {
+      "id": 39,
+      "peso": 5,
+      "valor": 5,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 40,
+      "peso": 99,
+      "valor": 74,
+      "razao_valor_peso": 0.7474747474747475
+    },
+    {
+      "id": 41,
+      "peso": 83,
+      "valor": 14,
+      "razao_valor_peso": 0.1686746987951807
+    },
+    {
+      "id": 42,
+      "peso": 56,
+      "valor": 65,
+      "razao_valor_peso": 1.1607142857142858
+    },
+    {
+      "id": 43,
+      "peso": 99,
+      "valor": 69,
+      "razao_valor_peso": 0.696969696969697
+    },
+    {
+      "id": 44,
+      "peso": 12,
+      "valor": 20,
+      "razao_valor_peso": 1.6666666666666667
+    },
+    {
+      "id": 45,
+      "peso": 92,
+      "valor": 99,
+      "razao_valor_peso": 1.076086956521739
+    },
+    {
+      "id": 46,
+      "peso": 80,
+      "valor": 77,
+      "razao_valor_peso": 0.9625
+    },
+    {
+      "id": 47,
+      "peso": 34,
+      "valor": 24,
+      "razao_valor_peso": 0.7058823529411765
+    },
+    {
+      "id": 48,
+      "peso": 31,
+      "valor": 79,
+      "razao_valor_peso": 2.5483870967741935
+    },
+    {
+      "id": 49,
+      "peso": 41,
+      "valor": 20,
+      "razao_valor_peso": 0.4878048780487805
+    },
+    {
+      "id": 50,
+      "peso": 76,
+      "valor": 94,
+      "razao_valor_peso": 1.236842105263158
+    },
+    {
+      "id": 51,
+      "peso": 11,
+      "valor": 8,
+      "razao_valor_peso": 0.7272727272727273
+    },
+    {
+      "id": 52,
+      "peso": 47,
+      "valor": 36,
+      "razao_valor_peso": 0.7659574468085106
+    },
+    {
+      "id": 53,
+      "peso": 57,
+      "valor": 88,
+      "razao_valor_peso": 1.543859649122807
+    },
+    {
+      "id": 54,
+      "peso": 28,
+      "valor": 62,
+      "razao_valor_peso": 2.2142857142857144
+    },
+    {
+      "id": 55,
+      "peso": 38,
+      "valor": 44,
+      "razao_valor_peso": 1.1578947368421053
+    },
+    {
+      "id": 56,
+      "peso": 11,
+      "valor": 15,
+      "razao_valor_peso": 1.3636363636363635
+    },
+    {
+      "id": 57,
+      "peso": 55,
+      "valor": 18,
+      "razao_valor_peso": 0.32727272727272727
+    },
+    {
+      "id": 58,
+      "peso": 38,
+      "valor": 80,
+      "razao_valor_peso": 2.1052631578947367
+    },
+    {
+      "id": 59,
+      "peso": 26,
+      "valor": 12,
+      "razao_valor_peso": 0.46153846153846156
+    },
+    {
+      "id": 60,
+      "peso": 61,
+      "valor": 94,
+      "razao_valor_peso": 1.540983606557377
+    },
+    {
+      "id": 61,
+      "peso": 31,
+      "valor": 35,
+      "razao_valor_peso": 1.1290322580645162
+    },
+    {
+      "id": 62,
+      "peso": 39,
+      "valor": 60,
+      "razao_valor_peso": 1.5384615384615385
+    },
+    {
+      "id": 63,
+      "peso": 73,
+      "valor": 39,
+      "razao_valor_peso": 0.5342465753424658
+    },
+    {
+      "id": 64,
+      "peso": 78,
+      "valor": 16,
+      "razao_valor_peso": 0.20512820512820512
+    },
+    {
+      "id": 65,
+      "peso": 91,
+      "valor": 1,
+      "razao_valor_peso": 0.01098901098901099
+    },
+    {
+      "id": 66,
+      "peso": 73,
+      "valor": 97,
+      "razao_valor_peso": 1.3287671232876712
+    },
+    {
+      "id": 67,
+      "peso": 16,
+      "valor": 49,
+      "razao_valor_peso": 3.0625
+    },
+    {
+      "id": 68,
+      "peso": 100,
+      "valor": 56,
+      "razao_valor_peso": 0.56
+    },
+    {
+      "id": 69,
+      "peso": 8,
+      "valor": 47,
+      "razao_valor_peso": 5.875
+    },
+    {
+      "id": 70,
+      "peso": 12,
+      "valor": 27,
+      "razao_valor_peso": 2.25
+    },
+    {
+      "id": 71,
+      "peso": 1,
+      "valor": 1,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 72,
+      "peso": 85,
+      "valor": 65,
+      "razao_valor_peso": 0.7647058823529411
+    },
+    {
+      "id": 73,
+      "peso": 52,
+      "valor": 67,
+      "razao_valor_peso": 1.2884615384615385
+    },
+    {
+      "id": 74,
+      "peso": 93,
+      "valor": 16,
+      "razao_valor_peso": 0.17204301075268819
+    },
+    {
+      "id": 75,
+      "peso": 44,
+      "valor": 67,
+      "razao_valor_peso": 1.5227272727272727
+    },
+    {
+      "id": 76,
+      "peso": 89,
+      "valor": 95,
+      "razao_valor_peso": 1.0674157303370786
+    },
+    {
+      "id": 77,
+      "peso": 94,
+      "valor": 21,
+      "razao_valor_peso": 0.22340425531914893
+    },
+    {
+      "id": 78,
+      "peso": 13,
+      "valor": 57,
+      "razao_valor_peso": 4.384615384615385
+    },
+    {
+      "id": 79,
+      "peso": 38,
+      "valor": 77,
+      "razao_valor_peso": 2.026315789473684
+    },
+    {
+      "id": 80,
+      "peso": 62,
+      "valor": 58,
+      "razao_valor_peso": 0.9354838709677419
+    },
+    {
+      "id": 81,
+      "peso": 11,
+      "valor": 54,
+      "razao_valor_peso": 4.909090909090909
+    },
+    {
+      "id": 82,
+      "peso": 84,
+      "valor": 12,
+      "razao_valor_peso": 0.14285714285714285
+    },
+    {
+      "id": 83,
+      "peso": 71,
+      "valor": 43,
+      "razao_valor_peso": 0.6056338028169014
+    },
+    {
+      "id": 84,
+      "peso": 80,
+      "valor": 31,
+      "razao_valor_peso": 0.3875
+    },
+    {
+      "id": 85,
+      "peso": 31,
+      "valor": 43,
+      "razao_valor_peso": 1.3870967741935485
+    },
+    {
+      "id": 86,
+      "peso": 86,
+      "valor": 76,
+      "razao_valor_peso": 0.8837209302325582
+    },
+    {
+      "id": 87,
+      "peso": 11,
+      "valor": 46,
+      "razao_valor_peso": 4.181818181818182
+    },
+    {
+      "id": 88,
+      "peso": 26,
+      "valor": 83,
+      "razao_valor_peso": 3.1923076923076925
+    },
+    {
+      "id": 89,
+      "peso": 44,
+      "valor": 41,
+      "razao_valor_peso": 0.9318181818181818
+    },
+    {
+      "id": 90,
+      "peso": 11,
+      "valor": 30,
+      "razao_valor_peso": 2.727272727272727
+    },
+    {
+      "id": 91,
+      "peso": 56,
+      "valor": 61,
+      "razao_valor_peso": 1.0892857142857142
+    },
+    {
+      "id": 92,
+      "peso": 5,
+      "valor": 91,
+      "razao_valor_peso": 18.2
+    },
+    {
+      "id": 93,
+      "peso": 84,
+      "valor": 26,
+      "razao_valor_peso": 0.30952380952380953
+    },
+    {
+      "id": 94,
+      "peso": 63,
+      "valor": 56,
+      "razao_valor_peso": 0.8888888888888888
+    },
+    {
+      "id": 95,
+      "peso": 80,
+      "valor": 31,
+      "razao_valor_peso": 0.3875
+    },
+    {
+      "id": 96,
+      "peso": 17,
+      "valor": 90,
+      "razao_valor_peso": 5.294117647058823
+    },
+    {
+      "id": 97,
+      "peso": 77,
+      "valor": 34,
+      "razao_valor_peso": 0.44155844155844154
+    },
+    {
+      "id": 98,
+      "peso": 13,
+      "valor": 80,
+      "razao_valor_peso": 6.153846153846154
+    },
+    {
+      "id": 99,
+      "peso": 40,
+      "valor": 54,
+      "razao_valor_peso": 1.35
+    },
+    {
+      "id": 100,
+      "peso": 100,
+      "valor": 23,
+      "razao_valor_peso": 0.23
+    },
+    {
+      "id": 101,
+      "peso": 57,
+      "valor": 5,
+      "razao_valor_peso": 0.08771929824561403
+    },
+    {
+      "id": 102,
+      "peso": 48,
+      "valor": 82,
+      "razao_valor_peso": 1.7083333333333333
+    },
+    {
+      "id": 103,
+      "peso": 84,
+      "valor": 8,
+      "razao_valor_peso": 0.09523809523809523
+    },
+    {
+      "id": 104,
+      "peso": 54,
+      "valor": 64,
+      "razao_valor_peso": 1.1851851851851851
+    },
+    {
+      "id": 105,
+      "peso": 99,
+      "valor": 95,
+      "razao_valor_peso": 0.9595959595959596
+    },
+    {
+      "id": 106,
+      "peso": 89,
+      "valor": 40,
+      "razao_valor_peso": 0.449438202247191
+    },
+    {
+      "id": 107,
+      "peso": 4,
+      "valor": 83,
+      "razao_valor_peso": 20.75
+    },
+    {
+      "id": 108,
+      "peso": 86,
+      "valor": 91,
+      "razao_valor_peso": 1.058139534883721
+    },
+    {
+      "id": 109,
+      "peso": 70,
+      "valor": 57,
+      "razao_valor_peso": 0.8142857142857143
+    },
+    {
+      "id": 110,
+      "peso": 8,
+      "valor": 37,
+      "razao_valor_peso": 4.625
+    },
+    {
+      "id": 111,
+      "peso": 46,
+      "valor": 2,
+      "razao_valor_peso": 0.043478260869565216
+    },
+    {
+      "id": 112,
+      "peso": 55,
+      "valor": 99,
+      "razao_valor_peso": 1.8
+    },
+    {
+      "id": 113,
+      "peso": 15,
+      "valor": 69,
+      "razao_valor_peso": 4.6
+    },
+    {
+      "id": 114,
+      "peso": 89,
+      "valor": 53,
+      "razao_valor_peso": 0.5955056179775281
+    },
+    {
+      "id": 115,
+      "peso": 71,
+      "valor": 57,
+      "razao_valor_peso": 0.8028169014084507
+    },
+    {
+      "id": 116,
+      "peso": 53,
+      "valor": 90,
+      "razao_valor_peso": 1.6981132075471699
+    },
+    {
+      "id": 117,
+      "peso": 13,
+      "valor": 68,
+      "razao_valor_peso": 5.230769230769231
+    },
+    {
+      "id": 118,
+      "peso": 6,
+      "valor": 48,
+      "razao_valor_peso": 8.0
+    },
+    {
+      "id": 119,
+      "peso": 66,
+      "valor": 50,
+      "razao_valor_peso": 0.7575757575757576
+    },
+    {
+      "id": 120,
+      "peso": 25,
+      "valor": 79,
+      "razao_valor_peso": 3.16
+    },
+    {
+      "id": 121,
+      "peso": 92,
+      "valor": 48,
+      "razao_valor_peso": 0.5217391304347826
+    },
+    {
+      "id": 122,
+      "peso": 21,
+      "valor": 100,
+      "razao_valor_peso": 4.761904761904762
+    },
+    {
+      "id": 123,
+      "peso": 82,
+      "valor": 96,
+      "razao_valor_peso": 1.170731707317073
+    },
+    {
+      "id": 124,
+      "peso": 85,
+      "valor": 50,
+      "razao_valor_peso": 0.5882352941176471
+    },
+    {
+      "id": 125,
+      "peso": 40,
+      "valor": 52,
+      "razao_valor_peso": 1.3
+    },
+    {
+      "id": 126,
+      "peso": 28,
+      "valor": 4,
+      "razao_valor_peso": 0.14285714285714285
+    },
+    {
+      "id": 127,
+      "peso": 57,
+      "valor": 92,
+      "razao_valor_peso": 1.6140350877192982
+    },
+    {
+      "id": 128,
+      "peso": 65,
+      "valor": 8,
+      "razao_valor_peso": 0.12307692307692308
+    },
+    {
+      "id": 129,
+      "peso": 15,
+      "valor": 22,
+      "razao_valor_peso": 1.4666666666666666
+    },
+    {
+      "id": 130,
+      "peso": 80,
+      "valor": 57,
+      "razao_valor_peso": 0.7125
+    },
+    {
+      "id": 131,
+      "peso": 15,
+      "valor": 36,
+      "razao_valor_peso": 2.4
+    },
+    {
+      "id": 132,
+      "peso": 66,
+      "valor": 73,
+      "razao_valor_peso": 1.106060606060606
+    },
+    {
+      "id": 133,
+      "peso": 70,
+      "valor": 31,
+      "razao_valor_peso": 0.44285714285714284
+    },
+    {
+      "id": 134,
+      "peso": 73,
+      "valor": 69,
+      "razao_valor_peso": 0.9452054794520548
+    },
+    {
+      "id": 135,
+      "peso": 11,
+      "valor": 70,
+      "razao_valor_peso": 6.363636363636363
+    },
+    {
+      "id": 136,
+      "peso": 73,
+      "valor": 40,
+      "razao_valor_peso": 0.547945205479452
+    },
+    {
+      "id": 137,
+      "peso": 31,
+      "valor": 62,
+      "razao_valor_peso": 2.0
+    },
+    {
+      "id": 138,
+      "peso": 72,
+      "valor": 25,
+      "razao_valor_peso": 0.3472222222222222
+    },
+    {
+      "id": 139,
+      "peso": 21,
+      "valor": 9,
+      "razao_valor_peso": 0.42857142857142855
+    },
+    {
+      "id": 140,
+      "peso": 83,
+      "valor": 55,
+      "razao_valor_peso": 0.6626506024096386
+    },
+    {
+      "id": 141,
+      "peso": 68,
+      "valor": 6,
+      "razao_valor_peso": 0.08823529411764706
+    },
+    {
+      "id": 142,
+      "peso": 35,
+      "valor": 79,
+      "razao_valor_peso": 2.257142857142857
+    },
+    {
+      "id": 143,
+      "peso": 90,
+      "valor": 33,
+      "razao_valor_peso": 0.36666666666666664
+    },
+    {
+      "id": 144,
+      "peso": 57,
+      "valor": 17,
+      "razao_valor_peso": 0.2982456140350877
+    },
+    {
+      "id": 145,
+      "peso": 31,
+      "valor": 98,
+      "razao_valor_peso": 3.161290322580645
+    },
+    {
+      "id": 146,
+      "peso": 88,
+      "valor": 77,
+      "razao_valor_peso": 0.875
+    },
+    {
+      "id": 147,
+      "peso": 4,
+      "valor": 91,
+      "razao_valor_peso": 22.75
+    },
+    {
+      "id": 148,
+      "peso": 11,
+      "valor": 67,
+      "razao_valor_peso": 6.090909090909091
+    },
+    {
+      "id": 149,
+      "peso": 92,
+      "valor": 2,
+      "razao_valor_peso": 0.021739130434782608
+    },
+    {
+      "id": 150,
+      "peso": 61,
+      "valor": 42,
+      "razao_valor_peso": 0.6885245901639344
+    },
+    {
+      "id": 151,
+      "peso": 66,
+      "valor": 24,
+      "razao_valor_peso": 0.36363636363636365
+    },
+    {
+      "id": 152,
+      "peso": 17,
+      "valor": 40,
+      "razao_valor_peso": 2.3529411764705883
+    },
+    {
+      "id": 153,
+      "peso": 92,
+      "valor": 30,
+      "razao_valor_peso": 0.32608695652173914
+    },
+    {
+      "id": 154,
+      "peso": 63,
+      "valor": 92,
+      "razao_valor_peso": 1.4603174603174602
+    },
+    {
+      "id": 155,
+      "peso": 30,
+      "valor": 13,
+      "razao_valor_peso": 0.43333333333333335
+    },
+    {
+      "id": 156,
+      "peso": 66,
+      "valor": 38,
+      "razao_valor_peso": 0.5757575757575758
+    },
+    {
+      "id": 157,
+      "peso": 76,
+      "valor": 54,
+      "razao_valor_peso": 0.7105263157894737
+    },
+    {
+      "id": 158,
+      "peso": 90,
+      "valor": 13,
+      "razao_valor_peso": 0.14444444444444443
+    },
+    {
+      "id": 159,
+      "peso": 54,
+      "valor": 16,
+      "razao_valor_peso": 0.2962962962962963
+    },
+    {
+      "id": 160,
+      "peso": 74,
+      "valor": 32,
+      "razao_valor_peso": 0.43243243243243246
+    },
+    {
+      "id": 161,
+      "peso": 90,
+      "valor": 7,
+      "razao_valor_peso": 0.07777777777777778
+    },
+    {
+      "id": 162,
+      "peso": 9,
+      "valor": 88,
+      "razao_valor_peso": 9.777777777777779
+    },
+    {
+      "id": 163,
+      "peso": 73,
+      "valor": 52,
+      "razao_valor_peso": 0.7123287671232876
+    },
+    {
+      "id": 164,
+      "peso": 16,
+      "valor": 48,
+      "razao_valor_peso": 3.0
+    },
+    {
+      "id": 165,
+      "peso": 17,
+      "valor": 69,
+      "razao_valor_peso": 4.0588235294117645
+    },
+    {
+      "id": 166,
+      "peso": 93,
+      "valor": 46,
+      "razao_valor_peso": 0.4946236559139785
+    },
+    {
+      "id": 167,
+      "peso": 12,
+      "valor": 20,
+      "razao_valor_peso": 1.6666666666666667
+    },
+    {
+      "id": 168,
+      "peso": 92,
+      "valor": 53,
+      "razao_valor_peso": 0.5760869565217391
+    },
+    {
+      "id": 169,
+      "peso": 52,
+      "valor": 7,
+      "razao_valor_peso": 0.1346153846153846
+    },
+    {
+      "id": 170,
+      "peso": 50,
+      "valor": 3,
+      "razao_valor_peso": 0.06
+    },
+    {
+      "id": 171,
+      "peso": 86,
+      "valor": 91,
+      "razao_valor_peso": 1.058139534883721
+    },
+    {
+      "id": 172,
+      "peso": 51,
+      "valor": 93,
+      "razao_valor_peso": 1.8235294117647058
+    },
+    {
+      "id": 173,
+      "peso": 72,
+      "valor": 76,
+      "razao_valor_peso": 1.0555555555555556
+    },
+    {
+      "id": 174,
+      "peso": 12,
+      "valor": 12,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 175,
+      "peso": 3,
+      "valor": 62,
+      "razao_valor_peso": 20.666666666666668
+    },
+    {
+      "id": 176,
+      "peso": 10,
+      "valor": 82,
+      "razao_valor_peso": 8.2
+    },
+    {
+      "id": 177,
+      "peso": 74,
+      "valor": 75,
+      "razao_valor_peso": 1.0135135135135136
+    },
+    {
+      "id": 178,
+      "peso": 15,
+      "valor": 73,
+      "razao_valor_peso": 4.866666666666666
+    },
+    {
+      "id": 179,
+      "peso": 81,
+      "valor": 44,
+      "razao_valor_peso": 0.5432098765432098
+    },
+    {
+      "id": 180,
+      "peso": 85,
+      "valor": 52,
+      "razao_valor_peso": 0.611764705882353
+    },
+    {
+      "id": 181,
+      "peso": 16,
+      "valor": 47,
+      "razao_valor_peso": 2.9375
+    },
+    {
+      "id": 182,
+      "peso": 35,
+      "valor": 52,
+      "razao_valor_peso": 1.4857142857142858
+    },
+    {
+      "id": 183,
+      "peso": 5,
+      "valor": 43,
+      "razao_valor_peso": 8.6
+    },
+    {
+      "id": 184,
+      "peso": 61,
+      "valor": 16,
+      "razao_valor_peso": 0.26229508196721313
+    },
+    {
+      "id": 185,
+      "peso": 44,
+      "valor": 12,
+      "razao_valor_peso": 0.2727272727272727
+    },
+    {
+      "id": 186,
+      "peso": 64,
+      "valor": 2,
+      "razao_valor_peso": 0.03125
+    },
+    {
+      "id": 187,
+      "peso": 65,
+      "valor": 21,
+      "razao_valor_peso": 0.3230769230769231
+    },
+    {
+      "id": 188,
+      "peso": 48,
+      "valor": 8,
+      "razao_valor_peso": 0.16666666666666666
+    },
+    {
+      "id": 189,
+      "peso": 2,
+      "valor": 67,
+      "razao_valor_peso": 33.5
+    },
+    {
+      "id": 190,
+      "peso": 26,
+      "valor": 53,
+      "razao_valor_peso": 2.0384615384615383
+    },
+    {
+      "id": 191,
+      "peso": 43,
+      "valor": 55,
+      "razao_valor_peso": 1.2790697674418605
+    },
+    {
+      "id": 192,
+      "peso": 55,
+      "valor": 57,
+      "razao_valor_peso": 1.0363636363636364
+    },
+    {
+      "id": 193,
+      "peso": 41,
+      "valor": 83,
+      "razao_valor_peso": 2.024390243902439
+    },
+    {
+      "id": 194,
+      "peso": 13,
+      "valor": 38,
+      "razao_valor_peso": 2.923076923076923
+    },
+    {
+      "id": 195,
+      "peso": 98,
+      "valor": 9,
+      "razao_valor_peso": 0.09183673469387756
+    },
+    {
+      "id": 196,
+      "peso": 69,
+      "valor": 96,
+      "razao_valor_peso": 1.391304347826087
+    },
+    {
+      "id": 197,
+      "peso": 36,
+      "valor": 54,
+      "razao_valor_peso": 1.5
+    },
+    {
+      "id": 198,
+      "peso": 16,
+      "valor": 12,
+      "razao_valor_peso": 0.75
+    },
+    {
+      "id": 199,
+      "peso": 16,
+      "valor": 99,
+      "razao_valor_peso": 6.1875
+    },
+    {
+      "id": 200,
+      "peso": 67,
+      "valor": 93,
+      "razao_valor_peso": 1.3880597014925373
+    },
+    {
+      "id": 201,
+      "peso": 7,
+      "valor": 15,
+      "razao_valor_peso": 2.142857142857143
+    },
+    {
+      "id": 202,
+      "peso": 13,
+      "valor": 84,
+      "razao_valor_peso": 6.461538461538462
+    },
+    {
+      "id": 203,
+      "peso": 40,
+      "valor": 29,
+      "razao_valor_peso": 0.725
+    },
+    {
+      "id": 204,
+      "peso": 45,
+      "valor": 15,
+      "razao_valor_peso": 0.3333333333333333
+    },
+    {
+      "id": 205,
+      "peso": 76,
+      "valor": 62,
+      "razao_valor_peso": 0.8157894736842105
+    },
+    {
+      "id": 206,
+      "peso": 89,
+      "valor": 52,
+      "razao_valor_peso": 0.5842696629213483
+    },
+    {
+      "id": 207,
+      "peso": 72,
+      "valor": 73,
+      "razao_valor_peso": 1.0138888888888888
+    },
+    {
+      "id": 208,
+      "peso": 40,
+      "valor": 95,
+      "razao_valor_peso": 2.375
+    },
+    {
+      "id": 209,
+      "peso": 55,
+      "valor": 13,
+      "razao_valor_peso": 0.23636363636363636
+    },
+    {
+      "id": 210,
+      "peso": 16,
+      "valor": 40,
+      "razao_valor_peso": 2.5
+    },
+    {
+      "id": 211,
+      "peso": 37,
+      "valor": 9,
+      "razao_valor_peso": 0.24324324324324326
+    },
+    {
+      "id": 212,
+      "peso": 73,
+      "valor": 83,
+      "razao_valor_peso": 1.1369863013698631
+    },
+    {
+      "id": 213,
+      "peso": 60,
+      "valor": 84,
+      "razao_valor_peso": 1.4
+    },
+    {
+      "id": 214,
+      "peso": 12,
+      "valor": 41,
+      "razao_valor_peso": 3.4166666666666665
+    },
+    {
+      "id": 215,
+      "peso": 100,
+      "valor": 43,
+      "razao_valor_peso": 0.43
+    },
+    {
+      "id": 216,
+      "peso": 42,
+      "valor": 66,
+      "razao_valor_peso": 1.5714285714285714
+    },
+    {
+      "id": 217,
+      "peso": 69,
+      "valor": 92,
+      "razao_valor_peso": 1.3333333333333333
+    },
+    {
+      "id": 218,
+      "peso": 44,
+      "valor": 62,
+      "razao_valor_peso": 1.4090909090909092
+    },
+    {
+      "id": 219,
+      "peso": 70,
+      "valor": 38,
+      "razao_valor_peso": 0.5428571428571428
+    },
+    {
+      "id": 220,
+      "peso": 76,
+      "valor": 42,
+      "razao_valor_peso": 0.5526315789473685
+    },
+    {
+      "id": 221,
+      "peso": 95,
+      "valor": 38,
+      "razao_valor_peso": 0.4
+    },
+    {
+      "id": 222,
+      "peso": 79,
+      "valor": 7,
+      "razao_valor_peso": 0.08860759493670886
+    },
+    {
+      "id": 223,
+      "peso": 4,
+      "valor": 75,
+      "razao_valor_peso": 18.75
+    },
+    {
+      "id": 224,
+      "peso": 91,
+      "valor": 32,
+      "razao_valor_peso": 0.3516483516483517
+    },
+    {
+      "id": 225,
+      "peso": 46,
+      "valor": 82,
+      "razao_valor_peso": 1.7826086956521738
+    },
+    {
+      "id": 226,
+      "peso": 45,
+      "valor": 100,
+      "razao_valor_peso": 2.2222222222222223
+    },
+    {
+      "id": 227,
+      "peso": 15,
+      "valor": 36,
+      "razao_valor_peso": 2.4
+    },
+    {
+      "id": 228,
+      "peso": 39,
+      "valor": 65,
+      "razao_valor_peso": 1.6666666666666667
+    },
+    {
+      "id": 229,
+      "peso": 13,
+      "valor": 83,
+      "razao_valor_peso": 6.384615384615385
+    },
+    {
+      "id": 230,
+      "peso": 100,
+      "valor": 49,
+      "razao_valor_peso": 0.49
+    },
+    {
+      "id": 231,
+      "peso": 1,
+      "valor": 58,
+      "razao_valor_peso": 58.0
+    },
+    {
+      "id": 232,
+      "peso": 67,
+      "valor": 62,
+      "razao_valor_peso": 0.9253731343283582
+    },
+    {
+      "id": 233,
+      "peso": 72,
+      "valor": 34,
+      "razao_valor_peso": 0.4722222222222222
+    },
+    {
+      "id": 234,
+      "peso": 100,
+      "valor": 32,
+      "razao_valor_peso": 0.32
+    },
+    {
+      "id": 235,
+      "peso": 73,
+      "valor": 86,
+      "razao_valor_peso": 1.178082191780822
+    },
+    {
+      "id": 236,
+      "peso": 9,
+      "valor": 70,
+      "razao_valor_peso": 7.777777777777778
+    },
+    {
+      "id": 237,
+      "peso": 42,
+      "valor": 18,
+      "razao_valor_peso": 0.42857142857142855
+    },
+    {
+      "id": 238,
+      "peso": 31,
+      "valor": 22,
+      "razao_valor_peso": 0.7096774193548387
+    },
+    {
+      "id": 239,
+      "peso": 10,
+      "valor": 18,
+      "razao_valor_peso": 1.8
+    },
+    {
+      "id": 240,
+      "peso": 74,
+      "valor": 98,
+      "razao_valor_peso": 1.3243243243243243
+    },
+    {
+      "id": 241,
+      "peso": 65,
+      "valor": 40,
+      "razao_valor_peso": 0.6153846153846154
+    },
+    {
+      "id": 242,
+      "peso": 10,
+      "valor": 80,
+      "razao_valor_peso": 8.0
+    },
+    {
+      "id": 243,
+      "peso": 65,
+      "valor": 81,
+      "razao_valor_peso": 1.2461538461538462
+    },
+    {
+      "id": 244,
+      "peso": 52,
+      "valor": 3,
+      "razao_valor_peso": 0.057692307692307696
+    },
+    {
+      "id": 245,
+      "peso": 17,
+      "valor": 83,
+      "razao_valor_peso": 4.882352941176471
+    },
+    {
+      "id": 246,
+      "peso": 59,
+      "valor": 58,
+      "razao_valor_peso": 0.9830508474576272
+    },
+    {
+      "id": 247,
+      "peso": 43,
+      "valor": 74,
+      "razao_valor_peso": 1.7209302325581395
+    },
+    {
+      "id": 248,
+      "peso": 40,
+      "valor": 89,
+      "razao_valor_peso": 2.225
+    },
+    {
+      "id": 249,
+      "peso": 92,
+      "valor": 82,
+      "razao_valor_peso": 0.8913043478260869
+    },
+    {
+      "id": 250,
+      "peso": 19,
+      "valor": 79,
+      "razao_valor_peso": 4.157894736842105
+    },
+    {
+      "id": 251,
+      "peso": 93,
+      "valor": 32,
+      "razao_valor_peso": 0.34408602150537637
+    },
+    {
+      "id": 252,
+      "peso": 81,
+      "valor": 95,
+      "razao_valor_peso": 1.1728395061728396
+    },
+    {
+      "id": 253,
+      "peso": 65,
+      "valor": 83,
+      "razao_valor_peso": 1.2769230769230768
+    },
+    {
+      "id": 254,
+      "peso": 14,
+      "valor": 33,
+      "razao_valor_peso": 2.357142857142857
+    },
+    {
+      "id": 255,
+      "peso": 4,
+      "valor": 6,
+      "razao_valor_peso": 1.5
+    },
+    {
+      "id": 256,
+      "peso": 51,
+      "valor": 74,
+      "razao_valor_peso": 1.4509803921568627
+    },
+    {
+      "id": 257,
+      "peso": 18,
+      "valor": 25,
+      "razao_valor_peso": 1.3888888888888888
+    },
+    {
+      "id": 258,
+      "peso": 98,
+      "valor": 35,
+      "razao_valor_peso": 0.35714285714285715
+    },
+    {
+      "id": 259,
+      "peso": 42,
+      "valor": 49,
+      "razao_valor_peso": 1.1666666666666667
+    },
+    {
+      "id": 260,
+      "peso": 93,
+      "valor": 1,
+      "razao_valor_peso": 0.010752688172043012
+    },
+    {
+      "id": 261,
+      "peso": 27,
+      "valor": 44,
+      "razao_valor_peso": 1.6296296296296295
+    },
+    {
+      "id": 262,
+      "peso": 1,
+      "valor": 58,
+      "razao_valor_peso": 58.0
+    },
+    {
+      "id": 263,
+      "peso": 52,
+      "valor": 57,
+      "razao_valor_peso": 1.0961538461538463
+    },
+    {
+      "id": 264,
+      "peso": 31,
+      "valor": 8,
+      "razao_valor_peso": 0.25806451612903225
+    },
+    {
+      "id": 265,
+      "peso": 50,
+      "valor": 22,
+      "razao_valor_peso": 0.44
+    },
+    {
+      "id": 266,
+      "peso": 29,
+      "valor": 66,
+      "razao_valor_peso": 2.2758620689655173
+    },
+    {
+      "id": 267,
+      "peso": 46,
+      "valor": 31,
+      "razao_valor_peso": 0.6739130434782609
+    },
+    {
+      "id": 268,
+      "peso": 10,
+      "valor": 96,
+      "razao_valor_peso": 9.6
+    },
+    {
+      "id": 269,
+      "peso": 87,
+      "valor": 78,
+      "razao_valor_peso": 0.896551724137931
+    },
+    {
+      "id": 270,
+      "peso": 2,
+      "valor": 72,
+      "razao_valor_peso": 36.0
+    },
+    {
+      "id": 271,
+      "peso": 99,
+      "valor": 39,
+      "razao_valor_peso": 0.3939393939393939
+    },
+    {
+      "id": 272,
+      "peso": 83,
+      "valor": 60,
+      "razao_valor_peso": 0.7228915662650602
+    },
+    {
+      "id": 273,
+      "peso": 71,
+      "valor": 41,
+      "razao_valor_peso": 0.5774647887323944
+    },
+    {
+      "id": 274,
+      "peso": 68,
+      "valor": 42,
+      "razao_valor_peso": 0.6176470588235294
+    },
+    {
+      "id": 275,
+      "peso": 40,
+      "valor": 98,
+      "razao_valor_peso": 2.45
+    },
+    {
+      "id": 276,
+      "peso": 31,
+      "valor": 83,
+      "razao_valor_peso": 2.6774193548387095
+    },
+    {
+      "id": 277,
+      "peso": 85,
+      "valor": 87,
+      "razao_valor_peso": 1.0235294117647058
+    },
+    {
+      "id": 278,
+      "peso": 57,
+      "valor": 47,
+      "razao_valor_peso": 0.8245614035087719
+    },
+    {
+      "id": 279,
+      "peso": 8,
+      "valor": 19,
+      "razao_valor_peso": 2.375
+    },
+    {
+      "id": 280,
+      "peso": 16,
+      "valor": 59,
+      "razao_valor_peso": 3.6875
+    },
+    {
+      "id": 281,
+      "peso": 88,
+      "valor": 44,
+      "razao_valor_peso": 0.5
+    },
+    {
+      "id": 282,
+      "peso": 71,
+      "valor": 13,
+      "razao_valor_peso": 0.18309859154929578
+    },
+    {
+      "id": 283,
+      "peso": 20,
+      "valor": 18,
+      "razao_valor_peso": 0.9
+    },
+    {
+      "id": 284,
+      "peso": 3,
+      "valor": 17,
+      "razao_valor_peso": 5.666666666666667
+    },
+    {
+      "id": 285,
+      "peso": 54,
+      "valor": 36,
+      "razao_valor_peso": 0.6666666666666666
+    },
+    {
+      "id": 286,
+      "peso": 28,
+      "valor": 3,
+      "razao_valor_peso": 0.10714285714285714
+    },
+    {
+      "id": 287,
+      "peso": 80,
+      "valor": 54,
+      "razao_valor_peso": 0.675
+    },
+    {
+      "id": 288,
+      "peso": 96,
+      "valor": 74,
+      "razao_valor_peso": 0.7708333333333334
+    },
+    {
+      "id": 289,
+      "peso": 86,
+      "valor": 32,
+      "razao_valor_peso": 0.37209302325581395
+    },
+    {
+      "id": 290,
+      "peso": 10,
+      "valor": 30,
+      "razao_valor_peso": 3.0
+    },
+    {
+      "id": 291,
+      "peso": 90,
+      "valor": 84,
+      "razao_valor_peso": 0.9333333333333333
+    },
+    {
+      "id": 292,
+      "peso": 97,
+      "valor": 77,
+      "razao_valor_peso": 0.7938144329896907
+    },
+    {
+      "id": 293,
+      "peso": 94,
+      "valor": 15,
+      "razao_valor_peso": 0.1595744680851064
+    },
+    {
+      "id": 294,
+      "peso": 86,
+      "valor": 91,
+      "razao_valor_peso": 1.058139534883721
+    },
+    {
+      "id": 295,
+      "peso": 95,
+      "valor": 66,
+      "razao_valor_peso": 0.6947368421052632
+    },
+    {
+      "id": 296,
+      "peso": 44,
+      "valor": 56,
+      "razao_valor_peso": 1.2727272727272727
+    },
+    {
+      "id": 297,
+      "peso": 20,
+      "valor": 1,
+      "razao_valor_peso": 0.05
+    },
+    {
+      "id": 298,
+      "peso": 20,
+      "valor": 31,
+      "razao_valor_peso": 1.55
+    },
+    {
+      "id": 299,
+      "peso": 49,
+      "valor": 15,
+      "razao_valor_peso": 0.30612244897959184
+    },
+    {
+      "id": 300,
+      "peso": 88,
+      "valor": 23,
+      "razao_valor_peso": 0.26136363636363635
+    },
+    {
+      "id": 301,
+      "peso": 59,
+      "valor": 68,
+      "razao_valor_peso": 1.152542372881356
+    },
+    {
+      "id": 302,
+      "peso": 94,
+      "valor": 69,
+      "razao_valor_peso": 0.7340425531914894
+    },
+    {
+      "id": 303,
+      "peso": 44,
+      "valor": 94,
+      "razao_valor_peso": 2.1363636363636362
+    },
+    {
+      "id": 304,
+      "peso": 37,
+      "valor": 45,
+      "razao_valor_peso": 1.2162162162162162
+    },
+    {
+      "id": 305,
+      "peso": 75,
+      "valor": 9,
+      "razao_valor_peso": 0.12
+    },
+    {
+      "id": 306,
+      "peso": 86,
+      "valor": 15,
+      "razao_valor_peso": 0.1744186046511628
+    },
+    {
+      "id": 307,
+      "peso": 1,
+      "valor": 100,
+      "razao_valor_peso": 100.0
+    },
+    {
+      "id": 308,
+      "peso": 31,
+      "valor": 29,
+      "razao_valor_peso": 0.9354838709677419
+    },
+    {
+      "id": 309,
+      "peso": 58,
+      "valor": 79,
+      "razao_valor_peso": 1.3620689655172413
+    },
+    {
+      "id": 310,
+      "peso": 52,
+      "valor": 51,
+      "razao_valor_peso": 0.9807692307692307
+    },
+    {
+      "id": 311,
+      "peso": 61,
+      "valor": 89,
+      "razao_valor_peso": 1.459016393442623
+    },
+    {
+      "id": 312,
+      "peso": 81,
+      "valor": 57,
+      "razao_valor_peso": 0.7037037037037037
+    },
+    {
+      "id": 313,
+      "peso": 91,
+      "valor": 72,
+      "razao_valor_peso": 0.7912087912087912
+    },
+    {
+      "id": 314,
+      "peso": 7,
+      "valor": 98,
+      "razao_valor_peso": 14.0
+    },
+    {
+      "id": 315,
+      "peso": 87,
+      "valor": 99,
+      "razao_valor_peso": 1.1379310344827587
+    },
+    {
+      "id": 316,
+      "peso": 90,
+      "valor": 78,
+      "razao_valor_peso": 0.8666666666666667
+    },
+    {
+      "id": 317,
+      "peso": 9,
+      "valor": 99,
+      "razao_valor_peso": 11.0
+    },
+    {
+      "id": 318,
+      "peso": 99,
+      "valor": 46,
+      "razao_valor_peso": 0.46464646464646464
+    },
+    {
+      "id": 319,
+      "peso": 46,
+      "valor": 16,
+      "razao_valor_peso": 0.34782608695652173
+    },
+    {
+      "id": 320,
+      "peso": 3,
+      "valor": 42,
+      "razao_valor_peso": 14.0
+    },
+    {
+      "id": 321,
+      "peso": 18,
+      "valor": 68,
+      "razao_valor_peso": 3.7777777777777777
+    },
+    {
+      "id": 322,
+      "peso": 3,
+      "valor": 21,
+      "razao_valor_peso": 7.0
+    },
+    {
+      "id": 323,
+      "peso": 28,
+      "valor": 28,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 324,
+      "peso": 71,
+      "valor": 14,
+      "razao_valor_peso": 0.19718309859154928
+    },
+    {
+      "id": 325,
+      "peso": 8,
+      "valor": 48,
+      "razao_valor_peso": 6.0
+    },
+    {
+      "id": 326,
+      "peso": 31,
+      "valor": 74,
+      "razao_valor_peso": 2.3870967741935485
+    },
+    {
+      "id": 327,
+      "peso": 60,
+      "valor": 30,
+      "razao_valor_peso": 0.5
+    },
+    {
+      "id": 328,
+      "peso": 30,
+      "valor": 80,
+      "razao_valor_peso": 2.6666666666666665
+    },
+    {
+      "id": 329,
+      "peso": 16,
+      "valor": 66,
+      "razao_valor_peso": 4.125
+    },
+    {
+      "id": 330,
+      "peso": 17,
+      "valor": 76,
+      "razao_valor_peso": 4.470588235294118
+    },
+    {
+      "id": 331,
+      "peso": 27,
+      "valor": 28,
+      "razao_valor_peso": 1.037037037037037
+    },
+    {
+      "id": 332,
+      "peso": 61,
+      "valor": 6,
+      "razao_valor_peso": 0.09836065573770492
+    },
+    {
+      "id": 333,
+      "peso": 12,
+      "valor": 16,
+      "razao_valor_peso": 1.3333333333333333
+    },
+    {
+      "id": 334,
+      "peso": 26,
+      "valor": 11,
+      "razao_valor_peso": 0.4230769230769231
+    },
+    {
+      "id": 335,
+      "peso": 19,
+      "valor": 77,
+      "razao_valor_peso": 4.052631578947368
+    },
+    {
+      "id": 336,
+      "peso": 87,
+      "valor": 78,
+      "razao_valor_peso": 0.896551724137931
+    },
+    {
+      "id": 337,
+      "peso": 57,
+      "valor": 71,
+      "razao_valor_peso": 1.2456140350877194
+    },
+    {
+      "id": 338,
+      "peso": 3,
+      "valor": 73,
+      "razao_valor_peso": 24.333333333333332
+    },
+    {
+      "id": 339,
+      "peso": 63,
+      "valor": 17,
+      "razao_valor_peso": 0.2698412698412698
+    },
+    {
+      "id": 340,
+      "peso": 81,
+      "valor": 75,
+      "razao_valor_peso": 0.9259259259259259
+    },
+    {
+      "id": 341,
+      "peso": 2,
+      "valor": 42,
+      "razao_valor_peso": 21.0
+    },
+    {
+      "id": 342,
+      "peso": 13,
+      "valor": 67,
+      "razao_valor_peso": 5.153846153846154
+    },
+    {
+      "id": 343,
+      "peso": 62,
+      "valor": 84,
+      "razao_valor_peso": 1.3548387096774193
+    },
+    {
+      "id": 344,
+      "peso": 5,
+      "valor": 75,
+      "razao_valor_peso": 15.0
+    },
+    {
+      "id": 345,
+      "peso": 89,
+      "valor": 63,
+      "razao_valor_peso": 0.7078651685393258
+    },
+    {
+      "id": 346,
+      "peso": 50,
+      "valor": 69,
+      "razao_valor_peso": 1.38
+    },
+    {
+      "id": 347,
+      "peso": 42,
+      "valor": 89,
+      "razao_valor_peso": 2.119047619047619
+    },
+    {
+      "id": 348,
+      "peso": 78,
+      "valor": 23,
+      "razao_valor_peso": 0.2948717948717949
+    },
+    {
+      "id": 349,
+      "peso": 36,
+      "valor": 70,
+      "razao_valor_peso": 1.9444444444444444
+    },
+    {
+      "id": 350,
+      "peso": 1,
+      "valor": 33,
+      "razao_valor_peso": 33.0
+    },
+    {
+      "id": 351,
+      "peso": 22,
+      "valor": 66,
+      "razao_valor_peso": 3.0
+    },
+    {
+      "id": 352,
+      "peso": 73,
+      "valor": 11,
+      "razao_valor_peso": 0.1506849315068493
+    },
+    {
+      "id": 353,
+      "peso": 90,
+      "valor": 72,
+      "razao_valor_peso": 0.8
+    },
+    {
+      "id": 354,
+      "peso": 73,
+      "valor": 1,
+      "razao_valor_peso": 0.0136986301369863
+    },
+    {
+      "id": 355,
+      "peso": 40,
+      "valor": 29,
+      "razao_valor_peso": 0.725
+    },
+    {
+      "id": 356,
+      "peso": 90,
+      "valor": 55,
+      "razao_valor_peso": 0.6111111111111112
+    },
+    {
+      "id": 357,
+      "peso": 29,
+      "valor": 99,
+      "razao_valor_peso": 3.413793103448276
+    },
+    {
+      "id": 358,
+      "peso": 93,
+      "valor": 58,
+      "razao_valor_peso": 0.6236559139784946
+    },
+    {
+      "id": 359,
+      "peso": 42,
+      "valor": 51,
+      "razao_valor_peso": 1.2142857142857142
+    },
+    {
+      "id": 360,
+      "peso": 64,
+      "valor": 86,
+      "razao_valor_peso": 1.34375
+    },
+    {
+      "id": 361,
+      "peso": 7,
+      "valor": 47,
+      "razao_valor_peso": 6.714285714285714
+    },
+    {
+      "id": 362,
+      "peso": 36,
+      "valor": 27,
+      "razao_valor_peso": 0.75
+    },
+    {
+      "id": 363,
+      "peso": 67,
+      "valor": 72,
+      "razao_valor_peso": 1.0746268656716418
+    },
+    {
+      "id": 364,
+      "peso": 34,
+      "valor": 42,
+      "razao_valor_peso": 1.2352941176470589
+    },
+    {
+      "id": 365,
+      "peso": 43,
+      "valor": 71,
+      "razao_valor_peso": 1.6511627906976745
+    },
+    {
+      "id": 366,
+      "peso": 59,
+      "valor": 65,
+      "razao_valor_peso": 1.1016949152542372
+    },
+    {
+      "id": 367,
+      "peso": 6,
+      "valor": 76,
+      "razao_valor_peso": 12.666666666666666
+    },
+    {
+      "id": 368,
+      "peso": 24,
+      "valor": 70,
+      "razao_valor_peso": 2.9166666666666665
+    },
+    {
+      "id": 369,
+      "peso": 96,
+      "valor": 7,
+      "razao_valor_peso": 0.07291666666666667
+    },
+    {
+      "id": 370,
+      "peso": 78,
+      "valor": 29,
+      "razao_valor_peso": 0.3717948717948718
+    },
+    {
+      "id": 371,
+      "peso": 72,
+      "valor": 91,
+      "razao_valor_peso": 1.2638888888888888
+    },
+    {
+      "id": 372,
+      "peso": 16,
+      "valor": 6,
+      "razao_valor_peso": 0.375
+    },
+    {
+      "id": 373,
+      "peso": 31,
+      "valor": 100,
+      "razao_valor_peso": 3.225806451612903
+    },
+    {
+      "id": 374,
+      "peso": 10,
+      "valor": 93,
+      "razao_valor_peso": 9.3
+    },
+    {
+      "id": 375,
+      "peso": 94,
+      "valor": 21,
+      "razao_valor_peso": 0.22340425531914893
+    },
+    {
+      "id": 376,
+      "peso": 16,
+      "valor": 95,
+      "razao_valor_peso": 5.9375
+    },
+    {
+      "id": 377,
+      "peso": 19,
+      "valor": 22,
+      "razao_valor_peso": 1.1578947368421053
+    },
+    {
+      "id": 378,
+      "peso": 66,
+      "valor": 49,
+      "razao_valor_peso": 0.7424242424242424
+    },
+    {
+      "id": 379,
+      "peso": 88,
+      "valor": 100,
+      "razao_valor_peso": 1.1363636363636365
+    },
+    {
+      "id": 380,
+      "peso": 90,
+      "valor": 83,
+      "razao_valor_peso": 0.9222222222222223
+    },
+    {
+      "id": 381,
+      "peso": 25,
+      "valor": 19,
+      "razao_valor_peso": 0.76
+    },
+    {
+      "id": 382,
+      "peso": 3,
+      "valor": 7,
+      "razao_valor_peso": 2.3333333333333335
+    },
+    {
+      "id": 383,
+      "peso": 93,
+      "valor": 20,
+      "razao_valor_peso": 0.21505376344086022
+    },
+    {
+      "id": 384,
+      "peso": 33,
+      "valor": 51,
+      "razao_valor_peso": 1.5454545454545454
+    },
+    {
+      "id": 385,
+      "peso": 3,
+      "valor": 53,
+      "razao_valor_peso": 17.666666666666668
+    },
+    {
+      "id": 386,
+      "peso": 93,
+      "valor": 69,
+      "razao_valor_peso": 0.7419354838709677
+    },
+    {
+      "id": 387,
+      "peso": 86,
+      "valor": 57,
+      "razao_valor_peso": 0.6627906976744186
+    },
+    {
+      "id": 388,
+      "peso": 4,
+      "valor": 92,
+      "razao_valor_peso": 23.0
+    },
+    {
+      "id": 389,
+      "peso": 25,
+      "valor": 47,
+      "razao_valor_peso": 1.88
+    },
+    {
+      "id": 390,
+      "peso": 55,
+      "valor": 25,
+      "razao_valor_peso": 0.45454545454545453
+    },
+    {
+      "id": 391,
+      "peso": 58,
+      "valor": 9,
+      "razao_valor_peso": 0.15517241379310345
+    },
+    {
+      "id": 392,
+      "peso": 86,
+      "valor": 93,
+      "razao_valor_peso": 1.0813953488372092
+    },
+    {
+      "id": 393,
+      "peso": 100,
+      "valor": 51,
+      "razao_valor_peso": 0.51
+    },
+    {
+      "id": 394,
+      "peso": 99,
+      "valor": 23,
+      "razao_valor_peso": 0.23232323232323232
+    },
+    {
+      "id": 395,
+      "peso": 35,
+      "valor": 61,
+      "razao_valor_peso": 1.7428571428571429
+    },
+    {
+      "id": 396,
+      "peso": 2,
+      "valor": 46,
+      "razao_valor_peso": 23.0
+    },
+    {
+      "id": 397,
+      "peso": 40,
+      "valor": 14,
+      "razao_valor_peso": 0.35
+    },
+    {
+      "id": 398,
+      "peso": 11,
+      "valor": 71,
+      "razao_valor_peso": 6.454545454545454
+    },
+    {
+      "id": 399,
+      "peso": 79,
+      "valor": 41,
+      "razao_valor_peso": 0.5189873417721519
+    },
+    {
+      "id": 400,
+      "peso": 42,
+      "valor": 6,
+      "razao_valor_peso": 0.14285714285714285
+    },
+    {
+      "id": 401,
+      "peso": 5,
+      "valor": 98,
+      "razao_valor_peso": 19.6
+    },
+    {
+      "id": 402,
+      "peso": 5,
+      "valor": 97,
+      "razao_valor_peso": 19.4
+    },
+    {
+      "id": 403,
+      "peso": 75,
+      "valor": 41,
+      "razao_valor_peso": 0.5466666666666666
+    },
+    {
+      "id": 404,
+      "peso": 16,
+      "valor": 46,
+      "razao_valor_peso": 2.875
+    },
+    {
+      "id": 405,
+      "peso": 95,
+      "valor": 34,
+      "razao_valor_peso": 0.35789473684210527
+    },
+    {
+      "id": 406,
+      "peso": 8,
+      "valor": 56,
+      "razao_valor_peso": 7.0
+    },
+    {
+      "id": 407,
+      "peso": 3,
+      "valor": 81,
+      "razao_valor_peso": 27.0
+    },
+    {
+      "id": 408,
+      "peso": 64,
+      "valor": 26,
+      "razao_valor_peso": 0.40625
+    },
+    {
+      "id": 409,
+      "peso": 75,
+      "valor": 34,
+      "razao_valor_peso": 0.4533333333333333
+    },
+    {
+      "id": 410,
+      "peso": 86,
+      "valor": 26,
+      "razao_valor_peso": 0.3023255813953488
+    },
+    {
+      "id": 411,
+      "peso": 26,
+      "valor": 4,
+      "razao_valor_peso": 0.15384615384615385
+    },
+    {
+      "id": 412,
+      "peso": 54,
+      "valor": 42,
+      "razao_valor_peso": 0.7777777777777778
+    },
+    {
+      "id": 413,
+      "peso": 50,
+      "valor": 40,
+      "razao_valor_peso": 0.8
+    },
+    {
+      "id": 414,
+      "peso": 51,
+      "valor": 87,
+      "razao_valor_peso": 1.7058823529411764
+    },
+    {
+      "id": 415,
+      "peso": 58,
+      "valor": 98,
+      "razao_valor_peso": 1.6896551724137931
+    },
+    {
+      "id": 416,
+      "peso": 75,
+      "valor": 27,
+      "razao_valor_peso": 0.36
+    },
+    {
+      "id": 417,
+      "peso": 22,
+      "valor": 72,
+      "razao_valor_peso": 3.272727272727273
+    },
+    {
+      "id": 418,
+      "peso": 19,
+      "valor": 40,
+      "razao_valor_peso": 2.1052631578947367
+    },
+    {
+      "id": 419,
+      "peso": 21,
+      "valor": 53,
+      "razao_valor_peso": 2.5238095238095237
+    },
+    {
+      "id": 420,
+      "peso": 24,
+      "valor": 72,
+      "razao_valor_peso": 3.0
+    },
+    {
+      "id": 421,
+      "peso": 100,
+      "valor": 93,
+      "razao_valor_peso": 0.93
+    },
+    {
+      "id": 422,
+      "peso": 79,
+      "valor": 74,
+      "razao_valor_peso": 0.9367088607594937
+    },
+    {
+      "id": 423,
+      "peso": 23,
+      "valor": 66,
+      "razao_valor_peso": 2.869565217391304
+    },
+    {
+      "id": 424,
+      "peso": 70,
+      "valor": 28,
+      "razao_valor_peso": 0.4
+    },
+    {
+      "id": 425,
+      "peso": 62,
+      "valor": 84,
+      "razao_valor_peso": 1.3548387096774193
+    },
+    {
+      "id": 426,
+      "peso": 70,
+      "valor": 100,
+      "razao_valor_peso": 1.4285714285714286
+    },
+    {
+      "id": 427,
+      "peso": 27,
+      "valor": 99,
+      "razao_valor_peso": 3.6666666666666665
+    },
+    {
+      "id": 428,
+      "peso": 33,
+      "valor": 26,
+      "razao_valor_peso": 0.7878787878787878
+    },
+    {
+      "id": 429,
+      "peso": 50,
+      "valor": 55,
+      "razao_valor_peso": 1.1
+    },
+    {
+      "id": 430,
+      "peso": 52,
+      "valor": 10,
+      "razao_valor_peso": 0.19230769230769232
+    },
+    {
+      "id": 431,
+      "peso": 91,
+      "valor": 7,
+      "razao_valor_peso": 0.07692307692307693
+    },
+    {
+      "id": 432,
+      "peso": 59,
+      "valor": 44,
+      "razao_valor_peso": 0.7457627118644068
+    },
+    {
+      "id": 433,
+      "peso": 94,
+      "valor": 57,
+      "razao_valor_peso": 0.6063829787234043
+    },
+    {
+      "id": 434,
+      "peso": 11,
+      "valor": 96,
+      "razao_valor_peso": 8.727272727272727
+    },
+    {
+      "id": 435,
+      "peso": 92,
+      "valor": 44,
+      "razao_valor_peso": 0.4782608695652174
+    },
+    {
+      "id": 436,
+      "peso": 33,
+      "valor": 5,
+      "razao_valor_peso": 0.15151515151515152
+    },
+    {
+      "id": 437,
+      "peso": 2,
+      "valor": 15,
+      "razao_valor_peso": 7.5
+    },
+    {
+      "id": 438,
+      "peso": 81,
+      "valor": 61,
+      "razao_valor_peso": 0.7530864197530864
+    },
+    {
+      "id": 439,
+      "peso": 28,
+      "valor": 60,
+      "razao_valor_peso": 2.142857142857143
+    },
+    {
+      "id": 440,
+      "peso": 34,
+      "valor": 73,
+      "razao_valor_peso": 2.1470588235294117
+    },
+    {
+      "id": 441,
+      "peso": 5,
+      "valor": 78,
+      "razao_valor_peso": 15.6
+    },
+    {
+      "id": 442,
+      "peso": 91,
+      "valor": 80,
+      "razao_valor_peso": 0.8791208791208791
+    },
+    {
+      "id": 443,
+      "peso": 77,
+      "valor": 50,
+      "razao_valor_peso": 0.6493506493506493
+    },
+    {
+      "id": 444,
+      "peso": 53,
+      "valor": 88,
+      "razao_valor_peso": 1.6603773584905661
+    },
+    {
+      "id": 445,
+      "peso": 39,
+      "valor": 18,
+      "razao_valor_peso": 0.46153846153846156
+    },
+    {
+      "id": 446,
+      "peso": 69,
+      "valor": 3,
+      "razao_valor_peso": 0.043478260869565216
+    },
+    {
+      "id": 447,
+      "peso": 20,
+      "valor": 35,
+      "razao_valor_peso": 1.75
+    },
+    {
+      "id": 448,
+      "peso": 1,
+      "valor": 90,
+      "razao_valor_peso": 90.0
+    },
+    {
+      "id": 449,
+      "peso": 62,
+      "valor": 77,
+      "razao_valor_peso": 1.2419354838709677
+    },
+    {
+      "id": 450,
+      "peso": 80,
+      "valor": 14,
+      "razao_valor_peso": 0.175
+    },
+    {
+      "id": 451,
+      "peso": 61,
+      "valor": 93,
+      "razao_valor_peso": 1.5245901639344261
+    },
+    {
+      "id": 452,
+      "peso": 41,
+      "valor": 78,
+      "razao_valor_peso": 1.9024390243902438
+    },
+    {
+      "id": 453,
+      "peso": 14,
+      "valor": 44,
+      "razao_valor_peso": 3.142857142857143
+    },
+    {
+      "id": 454,
+      "peso": 8,
+      "valor": 13,
+      "razao_valor_peso": 1.625
+    },
+    {
+      "id": 455,
+      "peso": 68,
+      "valor": 42,
+      "razao_valor_peso": 0.6176470588235294
+    },
+    {
+      "id": 456,
+      "peso": 23,
+      "valor": 36,
+      "razao_valor_peso": 1.565217391304348
+    },
+    {
+      "id": 457,
+      "peso": 84,
+      "valor": 88,
+      "razao_valor_peso": 1.0476190476190477
+    },
+    {
+      "id": 458,
+      "peso": 32,
+      "valor": 58,
+      "razao_valor_peso": 1.8125
+    },
+    {
+      "id": 459,
+      "peso": 60,
+      "valor": 77,
+      "razao_valor_peso": 1.2833333333333334
+    },
+    {
+      "id": 460,
+      "peso": 28,
+      "valor": 50,
+      "razao_valor_peso": 1.7857142857142858
+    },
+    {
+      "id": 461,
+      "peso": 87,
+      "valor": 60,
+      "razao_valor_peso": 0.6896551724137931
+    },
+    {
+      "id": 462,
+      "peso": 8,
+      "valor": 76,
+      "razao_valor_peso": 9.5
+    },
+    {
+      "id": 463,
+      "peso": 98,
+      "valor": 33,
+      "razao_valor_peso": 0.336734693877551
+    },
+    {
+      "id": 464,
+      "peso": 91,
+      "valor": 98,
+      "razao_valor_peso": 1.0769230769230769
+    },
+    {
+      "id": 465,
+      "peso": 32,
+      "valor": 45,
+      "razao_valor_peso": 1.40625
+    },
+    {
+      "id": 466,
+      "peso": 73,
+      "valor": 44,
+      "razao_valor_peso": 0.6027397260273972
+    },
+    {
+      "id": 467,
+      "peso": 89,
+      "valor": 85,
+      "razao_valor_peso": 0.9550561797752809
+    },
+    {
+      "id": 468,
+      "peso": 23,
+      "valor": 11,
+      "razao_valor_peso": 0.4782608695652174
+    },
+    {
+      "id": 469,
+      "peso": 81,
+      "valor": 70,
+      "razao_valor_peso": 0.8641975308641975
+    },
+    {
+      "id": 470,
+      "peso": 50,
+      "valor": 1,
+      "razao_valor_peso": 0.02
+    },
+    {
+      "id": 471,
+      "peso": 50,
+      "valor": 62,
+      "razao_valor_peso": 1.24
+    },
+    {
+      "id": 472,
+      "peso": 26,
+      "valor": 9,
+      "razao_valor_peso": 0.34615384615384615
+    },
+    {
+      "id": 473,
+      "peso": 26,
+      "valor": 4,
+      "razao_valor_peso": 0.15384615384615385
+    },
+    {
+      "id": 474,
+      "peso": 63,
+      "valor": 58,
+      "razao_valor_peso": 0.9206349206349206
+    },
+    {
+      "id": 475,
+      "peso": 32,
+      "valor": 65,
+      "razao_valor_peso": 2.03125
+    },
+    {
+      "id": 476,
+      "peso": 21,
+      "valor": 82,
+      "razao_valor_peso": 3.9047619047619047
+    },
+    {
+      "id": 477,
+      "peso": 79,
+      "valor": 93,
+      "razao_valor_peso": 1.1772151898734178
+    },
+    {
+      "id": 478,
+      "peso": 37,
+      "valor": 8,
+      "razao_valor_peso": 0.21621621621621623
+    },
+    {
+      "id": 479,
+      "peso": 51,
+      "valor": 44,
+      "razao_valor_peso": 0.8627450980392157
+    },
+    {
+      "id": 480,
+      "peso": 81,
+      "valor": 28,
+      "razao_valor_peso": 0.345679012345679
+    },
+    {
+      "id": 481,
+      "peso": 72,
+      "valor": 85,
+      "razao_valor_peso": 1.1805555555555556
+    },
+    {
+      "id": 482,
+      "peso": 34,
+      "valor": 97,
+      "razao_valor_peso": 2.8529411764705883
+    },
+    {
+      "id": 483,
+      "peso": 89,
+      "valor": 57,
+      "razao_valor_peso": 0.6404494382022472
+    },
+    {
+      "id": 484,
+      "peso": 68,
+      "valor": 47,
+      "razao_valor_peso": 0.6911764705882353
+    },
+    {
+      "id": 485,
+      "peso": 22,
+      "valor": 57,
+      "razao_valor_peso": 2.590909090909091
+    },
+    {
+      "id": 486,
+      "peso": 79,
+      "valor": 15,
+      "razao_valor_peso": 0.189873417721519
+    },
+    {
+      "id": 487,
+      "peso": 39,
+      "valor": 5,
+      "razao_valor_peso": 0.1282051282051282
+    },
+    {
+      "id": 488,
+      "peso": 59,
+      "valor": 58,
+      "razao_valor_peso": 0.9830508474576272
+    },
+    {
+      "id": 489,
+      "peso": 59,
+      "valor": 3,
+      "razao_valor_peso": 0.05084745762711865
+    },
+    {
+      "id": 490,
+      "peso": 14,
+      "valor": 56,
+      "razao_valor_peso": 4.0
+    },
+    {
+      "id": 491,
+      "peso": 69,
+      "valor": 37,
+      "razao_valor_peso": 0.5362318840579711
+    },
+    {
+      "id": 492,
+      "peso": 90,
+      "valor": 41,
+      "razao_valor_peso": 0.45555555555555555
+    },
+    {
+      "id": 493,
+      "peso": 2,
+      "valor": 12,
+      "razao_valor_peso": 6.0
+    },
+    {
+      "id": 494,
+      "peso": 92,
+      "valor": 9,
+      "razao_valor_peso": 0.09782608695652174
+    },
+    {
+      "id": 495,
+      "peso": 96,
+      "valor": 39,
+      "razao_valor_peso": 0.40625
+    },
+    {
+      "id": 496,
+      "peso": 96,
+      "valor": 39,
+      "razao_valor_peso": 0.40625
+    },
+    {
+      "id": 497,
+      "peso": 70,
+      "valor": 53,
+      "razao_valor_peso": 0.7571428571428571
+    },
+    {
+      "id": 498,
+      "peso": 46,
+      "valor": 58,
+      "razao_valor_peso": 1.2608695652173914
+    },
+    {
+      "id": 499,
+      "peso": 9,
+      "valor": 11,
+      "razao_valor_peso": 1.2222222222222223
+    },
+    {
+      "id": 500,
+      "peso": 78,
+      "valor": 40,
+      "razao_valor_peso": 0.5128205128205128
+    },
+    {
+      "id": 501,
+      "peso": 65,
+      "valor": 53,
+      "razao_valor_peso": 0.8153846153846154
+    },
+    {
+      "id": 502,
+      "peso": 82,
+      "valor": 79,
+      "razao_valor_peso": 0.9634146341463414
+    },
+    {
+      "id": 503,
+      "peso": 75,
+      "valor": 74,
+      "razao_valor_peso": 0.9866666666666667
+    },
+    {
+      "id": 504,
+      "peso": 79,
+      "valor": 77,
+      "razao_valor_peso": 0.9746835443037974
+    },
+    {
+      "id": 505,
+      "peso": 15,
+      "valor": 57,
+      "razao_valor_peso": 3.8
+    },
+    {
+      "id": 506,
+      "peso": 75,
+      "valor": 17,
+      "razao_valor_peso": 0.22666666666666666
+    },
+    {
+      "id": 507,
+      "peso": 28,
+      "valor": 8,
+      "razao_valor_peso": 0.2857142857142857
+    },
+    {
+      "id": 508,
+      "peso": 24,
+      "valor": 45,
+      "razao_valor_peso": 1.875
+    },
+    {
+      "id": 509,
+      "peso": 91,
+      "valor": 43,
+      "razao_valor_peso": 0.4725274725274725
+    },
+    {
+      "id": 510,
+      "peso": 66,
+      "valor": 83,
+      "razao_valor_peso": 1.2575757575757576
+    },
+    {
+      "id": 511,
+      "peso": 93,
+      "valor": 62,
+      "razao_valor_peso": 0.6666666666666666
+    },
+    {
+      "id": 512,
+      "peso": 42,
+      "valor": 25,
+      "razao_valor_peso": 0.5952380952380952
+    },
+    {
+      "id": 513,
+      "peso": 34,
+      "valor": 37,
+      "razao_valor_peso": 1.088235294117647
+    },
+    {
+      "id": 514,
+      "peso": 6,
+      "valor": 44,
+      "razao_valor_peso": 7.333333333333333
+    },
+    {
+      "id": 515,
+      "peso": 36,
+      "valor": 92,
+      "razao_valor_peso": 2.5555555555555554
+    },
+    {
+      "id": 516,
+      "peso": 90,
+      "valor": 63,
+      "razao_valor_peso": 0.7
+    },
+    {
+      "id": 517,
+      "peso": 86,
+      "valor": 22,
+      "razao_valor_peso": 0.2558139534883721
+    },
+    {
+      "id": 518,
+      "peso": 83,
+      "valor": 65,
+      "razao_valor_peso": 0.7831325301204819
+    },
+    {
+      "id": 519,
+      "peso": 99,
+      "valor": 80,
+      "razao_valor_peso": 0.8080808080808081
+    },
+    {
+      "id": 520,
+      "peso": 82,
+      "valor": 90,
+      "razao_valor_peso": 1.0975609756097562
+    },
+    {
+      "id": 521,
+      "peso": 22,
+      "valor": 42,
+      "razao_valor_peso": 1.9090909090909092
+    },
+    {
+      "id": 522,
+      "peso": 15,
+      "valor": 54,
+      "razao_valor_peso": 3.6
+    },
+    {
+      "id": 523,
+      "peso": 99,
+      "valor": 82,
+      "razao_valor_peso": 0.8282828282828283
+    },
+    {
+      "id": 524,
+      "peso": 96,
+      "valor": 92,
+      "razao_valor_peso": 0.9583333333333334
+    },
+    {
+      "id": 525,
+      "peso": 30,
+      "valor": 95,
+      "razao_valor_peso": 3.1666666666666665
+    },
+    {
+      "id": 526,
+      "peso": 17,
+      "valor": 77,
+      "razao_valor_peso": 4.529411764705882
+    },
+    {
+      "id": 527,
+      "peso": 63,
+      "valor": 65,
+      "razao_valor_peso": 1.0317460317460319
+    },
+    {
+      "id": 528,
+      "peso": 23,
+      "valor": 79,
+      "razao_valor_peso": 3.4347826086956523
+    },
+    {
+      "id": 529,
+      "peso": 82,
+      "valor": 1,
+      "razao_valor_peso": 0.012195121951219513
+    },
+    {
+      "id": 530,
+      "peso": 58,
+      "valor": 73,
+      "razao_valor_peso": 1.2586206896551724
+    },
+    {
+      "id": 531,
+      "peso": 83,
+      "valor": 88,
+      "razao_valor_peso": 1.0602409638554218
+    },
+    {
+      "id": 532,
+      "peso": 33,
+      "valor": 11,
+      "razao_valor_peso": 0.3333333333333333
+    },
+    {
+      "id": 533,
+      "peso": 60,
+      "valor": 57,
+      "razao_valor_peso": 0.95
+    },
+    {
+      "id": 534,
+      "peso": 88,
+      "valor": 53,
+      "razao_valor_peso": 0.6022727272727273
+    },
+    {
+      "id": 535,
+      "peso": 33,
+      "valor": 55,
+      "razao_valor_peso": 1.6666666666666667
+    },
+    {
+      "id": 536,
+      "peso": 25,
+      "valor": 91,
+      "razao_valor_peso": 3.64
+    },
+    {
+      "id": 537,
+      "peso": 100,
+      "valor": 94,
+      "razao_valor_peso": 0.94
+    },
+    {
+      "id": 538,
+      "peso": 93,
+      "valor": 3,
+      "razao_valor_peso": 0.03225806451612903
+    },
+    {
+      "id": 539,
+      "peso": 62,
+      "valor": 62,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 540,
+      "peso": 3,
+      "valor": 79,
+      "razao_valor_peso": 26.333333333333332
+    },
+    {
+      "id": 541,
+      "peso": 35,
+      "valor": 51,
+      "razao_valor_peso": 1.457142857142857
+    },
+    {
+      "id": 542,
+      "peso": 98,
+      "valor": 78,
+      "razao_valor_peso": 0.7959183673469388
+    },
+    {
+      "id": 543,
+      "peso": 52,
+      "valor": 35,
+      "razao_valor_peso": 0.6730769230769231
+    },
+    {
+      "id": 544,
+      "peso": 84,
+      "valor": 100,
+      "razao_valor_peso": 1.1904761904761905
+    },
+    {
+      "id": 545,
+      "peso": 79,
+      "valor": 46,
+      "razao_valor_peso": 0.5822784810126582
+    },
+    {
+      "id": 546,
+      "peso": 6,
+      "valor": 49,
+      "razao_valor_peso": 8.166666666666666
+    },
+    {
+      "id": 547,
+      "peso": 64,
+      "valor": 4,
+      "razao_valor_peso": 0.0625
+    },
+    {
+      "id": 548,
+      "peso": 86,
+      "valor": 13,
+      "razao_valor_peso": 0.1511627906976744
+    },
+    {
+      "id": 549,
+      "peso": 81,
+      "valor": 16,
+      "razao_valor_peso": 0.19753086419753085
+    },
+    {
+      "id": 550,
+      "peso": 69,
+      "valor": 87,
+      "razao_valor_peso": 1.2608695652173914
+    },
+    {
+      "id": 551,
+      "peso": 77,
+      "valor": 92,
+      "razao_valor_peso": 1.1948051948051948
+    },
+    {
+      "id": 552,
+      "peso": 60,
+      "valor": 23,
+      "razao_valor_peso": 0.38333333333333336
+    },
+    {
+      "id": 553,
+      "peso": 32,
+      "valor": 43,
+      "razao_valor_peso": 1.34375
+    },
+    {
+      "id": 554,
+      "peso": 75,
+      "valor": 62,
+      "razao_valor_peso": 0.8266666666666667
+    },
+    {
+      "id": 555,
+      "peso": 72,
+      "valor": 81,
+      "razao_valor_peso": 1.125
+    },
+    {
+      "id": 556,
+      "peso": 46,
+      "valor": 25,
+      "razao_valor_peso": 0.5434782608695652
+    },
+    {
+      "id": 557,
+      "peso": 84,
+      "valor": 56,
+      "razao_valor_peso": 0.6666666666666666
+    },
+    {
+      "id": 558,
+      "peso": 58,
+      "valor": 57,
+      "razao_valor_peso": 0.9827586206896551
+    },
+    {
+      "id": 559,
+      "peso": 37,
+      "valor": 76,
+      "razao_valor_peso": 2.054054054054054
+    },
+    {
+      "id": 560,
+      "peso": 71,
+      "valor": 44,
+      "razao_valor_peso": 0.6197183098591549
+    },
+    {
+      "id": 561,
+      "peso": 18,
+      "valor": 29,
+      "razao_valor_peso": 1.6111111111111112
+    },
+    {
+      "id": 562,
+      "peso": 81,
+      "valor": 10,
+      "razao_valor_peso": 0.12345679012345678
+    },
+    {
+      "id": 563,
+      "peso": 10,
+      "valor": 56,
+      "razao_valor_peso": 5.6
+    },
+    {
+      "id": 564,
+      "peso": 3,
+      "valor": 51,
+      "razao_valor_peso": 17.0
+    },
+    {
+      "id": 565,
+      "peso": 78,
+      "valor": 84,
+      "razao_valor_peso": 1.0769230769230769
+    },
+    {
+      "id": 566,
+      "peso": 10,
+      "valor": 36,
+      "razao_valor_peso": 3.6
+    },
+    {
+      "id": 567,
+      "peso": 26,
+      "valor": 27,
+      "razao_valor_peso": 1.0384615384615385
+    },
+    {
+      "id": 568,
+      "peso": 86,
+      "valor": 23,
+      "razao_valor_peso": 0.26744186046511625
+    },
+    {
+      "id": 569,
+      "peso": 36,
+      "valor": 72,
+      "razao_valor_peso": 2.0
+    },
+    {
+      "id": 570,
+      "peso": 29,
+      "valor": 30,
+      "razao_valor_peso": 1.0344827586206897
+    },
+    {
+      "id": 571,
+      "peso": 8,
+      "valor": 27,
+      "razao_valor_peso": 3.375
+    },
+    {
+      "id": 572,
+      "peso": 11,
+      "valor": 50,
+      "razao_valor_peso": 4.545454545454546
+    },
+    {
+      "id": 573,
+      "peso": 11,
+      "valor": 61,
+      "razao_valor_peso": 5.545454545454546
+    },
+    {
+      "id": 574,
+      "peso": 97,
+      "valor": 41,
+      "razao_valor_peso": 0.422680412371134
+    },
+    {
+      "id": 575,
+      "peso": 34,
+      "valor": 71,
+      "razao_valor_peso": 2.088235294117647
+    },
+    {
+      "id": 576,
+      "peso": 68,
+      "valor": 50,
+      "razao_valor_peso": 0.7352941176470589
+    },
+    {
+      "id": 577,
+      "peso": 96,
+      "valor": 77,
+      "razao_valor_peso": 0.8020833333333334
+    },
+    {
+      "id": 578,
+      "peso": 12,
+      "valor": 20,
+      "razao_valor_peso": 1.6666666666666667
+    },
+    {
+      "id": 579,
+      "peso": 93,
+      "valor": 11,
+      "razao_valor_peso": 0.11827956989247312
+    },
+    {
+      "id": 580,
+      "peso": 11,
+      "valor": 26,
+      "razao_valor_peso": 2.3636363636363638
+    },
+    {
+      "id": 581,
+      "peso": 32,
+      "valor": 34,
+      "razao_valor_peso": 1.0625
+    },
+    {
+      "id": 582,
+      "peso": 97,
+      "valor": 33,
+      "razao_valor_peso": 0.3402061855670103
+    },
+    {
+      "id": 583,
+      "peso": 36,
+      "valor": 99,
+      "razao_valor_peso": 2.75
+    },
+    {
+      "id": 584,
+      "peso": 87,
+      "valor": 91,
+      "razao_valor_peso": 1.0459770114942528
+    },
+    {
+      "id": 585,
+      "peso": 74,
+      "valor": 70,
+      "razao_valor_peso": 0.9459459459459459
+    },
+    {
+      "id": 586,
+      "peso": 31,
+      "valor": 49,
+      "razao_valor_peso": 1.5806451612903225
+    },
+    {
+      "id": 587,
+      "peso": 24,
+      "valor": 97,
+      "razao_valor_peso": 4.041666666666667
+    },
+    {
+      "id": 588,
+      "peso": 42,
+      "valor": 30,
+      "razao_valor_peso": 0.7142857142857143
+    },
+    {
+      "id": 589,
+      "peso": 38,
+      "valor": 60,
+      "razao_valor_peso": 1.5789473684210527
+    },
+    {
+      "id": 590,
+      "peso": 36,
+      "valor": 14,
+      "razao_valor_peso": 0.3888888888888889
+    },
+    {
+      "id": 591,
+      "peso": 5,
+      "valor": 100,
+      "razao_valor_peso": 20.0
+    },
+    {
+      "id": 592,
+      "peso": 58,
+      "valor": 95,
+      "razao_valor_peso": 1.6379310344827587
+    },
+    {
+      "id": 593,
+      "peso": 39,
+      "valor": 40,
+      "razao_valor_peso": 1.0256410256410255
+    },
+    {
+      "id": 594,
+      "peso": 50,
+      "valor": 23,
+      "razao_valor_peso": 0.46
+    },
+    {
+      "id": 595,
+      "peso": 38,
+      "valor": 77,
+      "razao_valor_peso": 2.026315789473684
+    },
+    {
+      "id": 596,
+      "peso": 76,
+      "valor": 99,
+      "razao_valor_peso": 1.3026315789473684
+    },
+    {
+      "id": 597,
+      "peso": 93,
+      "valor": 92,
+      "razao_valor_peso": 0.989247311827957
+    },
+    {
+      "id": 598,
+      "peso": 7,
+      "valor": 99,
+      "razao_valor_peso": 14.142857142857142
+    },
+    {
+      "id": 599,
+      "peso": 56,
+      "valor": 10,
+      "razao_valor_peso": 0.17857142857142858
+    },
+    {
+      "id": 600,
+      "peso": 20,
+      "valor": 26,
+      "razao_valor_peso": 1.3
+    },
+    {
+      "id": 601,
+      "peso": 26,
+      "valor": 25,
+      "razao_valor_peso": 0.9615384615384616
+    },
+    {
+      "id": 602,
+      "peso": 47,
+      "valor": 4,
+      "razao_valor_peso": 0.0851063829787234
+    },
+    {
+      "id": 603,
+      "peso": 57,
+      "valor": 8,
+      "razao_valor_peso": 0.14035087719298245
+    },
+    {
+      "id": 604,
+      "peso": 42,
+      "valor": 39,
+      "razao_valor_peso": 0.9285714285714286
+    },
+    {
+      "id": 605,
+      "peso": 15,
+      "valor": 70,
+      "razao_valor_peso": 4.666666666666667
+    },
+    {
+      "id": 606,
+      "peso": 33,
+      "valor": 33,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 607,
+      "peso": 97,
+      "valor": 57,
+      "razao_valor_peso": 0.5876288659793815
+    },
+    {
+      "id": 608,
+      "peso": 21,
+      "valor": 13,
+      "razao_valor_peso": 0.6190476190476191
+    },
+    {
+      "id": 609,
+      "peso": 99,
+      "valor": 25,
+      "razao_valor_peso": 0.25252525252525254
+    },
+    {
+      "id": 610,
+      "peso": 1,
+      "valor": 8,
+      "razao_valor_peso": 8.0
+    },
+    {
+      "id": 611,
+      "peso": 41,
+      "valor": 26,
+      "razao_valor_peso": 0.6341463414634146
+    },
+    {
+      "id": 612,
+      "peso": 52,
+      "valor": 13,
+      "razao_valor_peso": 0.25
+    },
+    {
+      "id": 613,
+      "peso": 35,
+      "valor": 31,
+      "razao_valor_peso": 0.8857142857142857
+    },
+    {
+      "id": 614,
+      "peso": 91,
+      "valor": 54,
+      "razao_valor_peso": 0.5934065934065934
+    },
+    {
+      "id": 615,
+      "peso": 38,
+      "valor": 76,
+      "razao_valor_peso": 2.0
+    },
+    {
+      "id": 616,
+      "peso": 100,
+      "valor": 87,
+      "razao_valor_peso": 0.87
+    },
+    {
+      "id": 617,
+      "peso": 81,
+      "valor": 75,
+      "razao_valor_peso": 0.9259259259259259
+    },
+    {
+      "id": 618,
+      "peso": 76,
+      "valor": 99,
+      "razao_valor_peso": 1.3026315789473684
+    },
+    {
+      "id": 619,
+      "peso": 72,
+      "valor": 58,
+      "razao_valor_peso": 0.8055555555555556
+    },
+    {
+      "id": 620,
+      "peso": 71,
+      "valor": 33,
+      "razao_valor_peso": 0.4647887323943662
+    },
+    {
+      "id": 621,
+      "peso": 85,
+      "valor": 96,
+      "razao_valor_peso": 1.1294117647058823
+    },
+    {
+      "id": 622,
+      "peso": 4,
+      "valor": 69,
+      "razao_valor_peso": 17.25
+    },
+    {
+      "id": 623,
+      "peso": 57,
+      "valor": 36,
+      "razao_valor_peso": 0.631578947368421
+    },
+    {
+      "id": 624,
+      "peso": 72,
+      "valor": 90,
+      "razao_valor_peso": 1.25
+    },
+    {
+      "id": 625,
+      "peso": 95,
+      "valor": 2,
+      "razao_valor_peso": 0.021052631578947368
+    },
+    {
+      "id": 626,
+      "peso": 78,
+      "valor": 23,
+      "razao_valor_peso": 0.2948717948717949
+    },
+    {
+      "id": 627,
+      "peso": 86,
+      "valor": 8,
+      "razao_valor_peso": 0.09302325581395349
+    },
+    {
+      "id": 628,
+      "peso": 43,
+      "valor": 52,
+      "razao_valor_peso": 1.2093023255813953
+    },
+    {
+      "id": 629,
+      "peso": 28,
+      "valor": 20,
+      "razao_valor_peso": 0.7142857142857143
+    },
+    {
+      "id": 630,
+      "peso": 7,
+      "valor": 96,
+      "razao_valor_peso": 13.714285714285714
+    },
+    {
+      "id": 631,
+      "peso": 72,
+      "valor": 36,
+      "razao_valor_peso": 0.5
+    },
+    {
+      "id": 632,
+      "peso": 56,
+      "valor": 24,
+      "razao_valor_peso": 0.42857142857142855
+    },
+    {
+      "id": 633,
+      "peso": 14,
+      "valor": 17,
+      "razao_valor_peso": 1.2142857142857142
+    },
+    {
+      "id": 634,
+      "peso": 66,
+      "valor": 10,
+      "razao_valor_peso": 0.15151515151515152
+    },
+    {
+      "id": 635,
+      "peso": 32,
+      "valor": 79,
+      "razao_valor_peso": 2.46875
+    },
+    {
+      "id": 636,
+      "peso": 91,
+      "valor": 23,
+      "razao_valor_peso": 0.25274725274725274
+    },
+    {
+      "id": 637,
+      "peso": 59,
+      "valor": 34,
+      "razao_valor_peso": 0.576271186440678
+    },
+    {
+      "id": 638,
+      "peso": 58,
+      "valor": 60,
+      "razao_valor_peso": 1.0344827586206897
+    },
+    {
+      "id": 639,
+      "peso": 49,
+      "valor": 96,
+      "razao_valor_peso": 1.9591836734693877
+    },
+    {
+      "id": 640,
+      "peso": 96,
+      "valor": 100,
+      "razao_valor_peso": 1.0416666666666667
+    },
+    {
+      "id": 641,
+      "peso": 49,
+      "valor": 15,
+      "razao_valor_peso": 0.30612244897959184
+    },
+    {
+      "id": 642,
+      "peso": 91,
+      "valor": 76,
+      "razao_valor_peso": 0.8351648351648352
+    },
+    {
+      "id": 643,
+      "peso": 41,
+      "valor": 24,
+      "razao_valor_peso": 0.5853658536585366
+    },
+    {
+      "id": 644,
+      "peso": 100,
+      "valor": 49,
+      "razao_valor_peso": 0.49
+    },
+    {
+      "id": 645,
+      "peso": 31,
+      "valor": 2,
+      "razao_valor_peso": 0.06451612903225806
+    },
+    {
+      "id": 646,
+      "peso": 52,
+      "valor": 93,
+      "razao_valor_peso": 1.7884615384615385
+    },
+    {
+      "id": 647,
+      "peso": 52,
+      "valor": 33,
+      "razao_valor_peso": 0.6346153846153846
+    },
+    {
+      "id": 648,
+      "peso": 87,
+      "valor": 47,
+      "razao_valor_peso": 0.5402298850574713
+    },
+    {
+      "id": 649,
+      "peso": 50,
+      "valor": 27,
+      "razao_valor_peso": 0.54
+    },
+    {
+      "id": 650,
+      "peso": 68,
+      "valor": 89,
+      "razao_valor_peso": 1.3088235294117647
+    },
+    {
+      "id": 651,
+      "peso": 21,
+      "valor": 21,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 652,
+      "peso": 17,
+      "valor": 50,
+      "razao_valor_peso": 2.9411764705882355
+    },
+    {
+      "id": 653,
+      "peso": 68,
+      "valor": 65,
+      "razao_valor_peso": 0.9558823529411765
+    },
+    {
+      "id": 654,
+      "peso": 75,
+      "valor": 26,
+      "razao_valor_peso": 0.3466666666666667
+    },
+    {
+      "id": 655,
+      "peso": 93,
+      "valor": 37,
+      "razao_valor_peso": 0.3978494623655914
+    },
+    {
+      "id": 656,
+      "peso": 44,
+      "valor": 46,
+      "razao_valor_peso": 1.0454545454545454
+    },
+    {
+      "id": 657,
+      "peso": 6,
+      "valor": 62,
+      "razao_valor_peso": 10.333333333333334
+    },
+    {
+      "id": 658,
+      "peso": 41,
+      "valor": 39,
+      "razao_valor_peso": 0.9512195121951219
+    },
+    {
+      "id": 659,
+      "peso": 69,
+      "valor": 12,
+      "razao_valor_peso": 0.17391304347826086
+    },
+    {
+      "id": 660,
+      "peso": 84,
+      "valor": 76,
+      "razao_valor_peso": 0.9047619047619048
+    },
+    {
+      "id": 661,
+      "peso": 26,
+      "valor": 78,
+      "razao_valor_peso": 3.0
+    },
+    {
+      "id": 662,
+      "peso": 59,
+      "valor": 4,
+      "razao_valor_peso": 0.06779661016949153
+    },
+    {
+      "id": 663,
+      "peso": 58,
+      "valor": 12,
+      "razao_valor_peso": 0.20689655172413793
+    },
+    {
+      "id": 664,
+      "peso": 22,
+      "valor": 30,
+      "razao_valor_peso": 1.3636363636363635
+    },
+    {
+      "id": 665,
+      "peso": 37,
+      "valor": 54,
+      "razao_valor_peso": 1.4594594594594594
+    },
+    {
+      "id": 666,
+      "peso": 6,
+      "valor": 16,
+      "razao_valor_peso": 2.6666666666666665
+    },
+    {
+      "id": 667,
+      "peso": 63,
+      "valor": 96,
+      "razao_valor_peso": 1.5238095238095237
+    },
+    {
+      "id": 668,
+      "peso": 100,
+      "valor": 19,
+      "razao_valor_peso": 0.19
+    },
+    {
+      "id": 669,
+      "peso": 64,
+      "valor": 71,
+      "razao_valor_peso": 1.109375
+    },
+    {
+      "id": 670,
+      "peso": 56,
+      "valor": 51,
+      "razao_valor_peso": 0.9107142857142857
+    },
+    {
+      "id": 671,
+      "peso": 39,
+      "valor": 1,
+      "razao_valor_peso": 0.02564102564102564
+    },
+    {
+      "id": 672,
+      "peso": 18,
+      "valor": 56,
+      "razao_valor_peso": 3.111111111111111
+    },
+    {
+      "id": 673,
+      "peso": 84,
+      "valor": 59,
+      "razao_valor_peso": 0.7023809523809523
+    },
+    {
+      "id": 674,
+      "peso": 16,
+      "valor": 10,
+      "razao_valor_peso": 0.625
+    },
+    {
+      "id": 675,
+      "peso": 63,
+      "valor": 82,
+      "razao_valor_peso": 1.3015873015873016
+    },
+    {
+      "id": 676,
+      "peso": 35,
+      "valor": 84,
+      "razao_valor_peso": 2.4
+    },
+    {
+      "id": 677,
+      "peso": 51,
+      "valor": 21,
+      "razao_valor_peso": 0.4117647058823529
+    },
+    {
+      "id": 678,
+      "peso": 71,
+      "valor": 81,
+      "razao_valor_peso": 1.1408450704225352
+    },
+    {
+      "id": 679,
+      "peso": 37,
+      "valor": 70,
+      "razao_valor_peso": 1.8918918918918919
+    },
+    {
+      "id": 680,
+      "peso": 41,
+      "valor": 48,
+      "razao_valor_peso": 1.170731707317073
+    },
+    {
+      "id": 681,
+      "peso": 33,
+      "valor": 49,
+      "razao_valor_peso": 1.4848484848484849
+    },
+    {
+      "id": 682,
+      "peso": 37,
+      "valor": 66,
+      "razao_valor_peso": 1.7837837837837838
+    },
+    {
+      "id": 683,
+      "peso": 24,
+      "valor": 41,
+      "razao_valor_peso": 1.7083333333333333
+    },
+    {
+      "id": 684,
+      "peso": 43,
+      "valor": 26,
+      "razao_valor_peso": 0.6046511627906976
+    },
+    {
+      "id": 685,
+      "peso": 90,
+      "valor": 51,
+      "razao_valor_peso": 0.5666666666666667
+    },
+    {
+      "id": 686,
+      "peso": 65,
+      "valor": 81,
+      "razao_valor_peso": 1.2461538461538462
+    },
+    {
+      "id": 687,
+      "peso": 91,
+      "valor": 27,
+      "razao_valor_peso": 0.2967032967032967
+    },
+    {
+      "id": 688,
+      "peso": 96,
+      "valor": 97,
+      "razao_valor_peso": 1.0104166666666667
+    },
+    {
+      "id": 689,
+      "peso": 16,
+      "valor": 91,
+      "razao_valor_peso": 5.6875
+    },
+    {
+      "id": 690,
+      "peso": 14,
+      "valor": 78,
+      "razao_valor_peso": 5.571428571428571
+    },
+    {
+      "id": 691,
+      "peso": 25,
+      "valor": 86,
+      "razao_valor_peso": 3.44
+    },
+    {
+      "id": 692,
+      "peso": 44,
+      "valor": 11,
+      "razao_valor_peso": 0.25
+    },
+    {
+      "id": 693,
+      "peso": 48,
+      "valor": 46,
+      "razao_valor_peso": 0.9583333333333334
+    },
+    {
+      "id": 694,
+      "peso": 63,
+      "valor": 64,
+      "razao_valor_peso": 1.0158730158730158
+    },
+    {
+      "id": 695,
+      "peso": 27,
+      "valor": 71,
+      "razao_valor_peso": 2.6296296296296298
+    },
+    {
+      "id": 696,
+      "peso": 90,
+      "valor": 9,
+      "razao_valor_peso": 0.1
+    },
+    {
+      "id": 697,
+      "peso": 19,
+      "valor": 27,
+      "razao_valor_peso": 1.4210526315789473
+    },
+    {
+      "id": 698,
+      "peso": 9,
+      "valor": 51,
+      "razao_valor_peso": 5.666666666666667
+    },
+    {
+      "id": 699,
+      "peso": 43,
+      "valor": 89,
+      "razao_valor_peso": 2.0697674418604652
+    },
+    {
+      "id": 700,
+      "peso": 7,
+      "valor": 3,
+      "razao_valor_peso": 0.42857142857142855
+    },
+    {
+      "id": 701,
+      "peso": 96,
+      "valor": 58,
+      "razao_valor_peso": 0.6041666666666666
+    },
+    {
+      "id": 702,
+      "peso": 72,
+      "valor": 11,
+      "razao_valor_peso": 0.1527777777777778
+    },
+    {
+      "id": 703,
+      "peso": 62,
+      "valor": 94,
+      "razao_valor_peso": 1.5161290322580645
+    },
+    {
+      "id": 704,
+      "peso": 41,
+      "valor": 23,
+      "razao_valor_peso": 0.5609756097560976
+    },
+    {
+      "id": 705,
+      "peso": 77,
+      "valor": 41,
+      "razao_valor_peso": 0.5324675324675324
+    },
+    {
+      "id": 706,
+      "peso": 40,
+      "valor": 56,
+      "razao_valor_peso": 1.4
+    },
+    {
+      "id": 707,
+      "peso": 74,
+      "valor": 11,
+      "razao_valor_peso": 0.14864864864864866
+    },
+    {
+      "id": 708,
+      "peso": 97,
+      "valor": 86,
+      "razao_valor_peso": 0.8865979381443299
+    },
+    {
+      "id": 709,
+      "peso": 22,
+      "valor": 46,
+      "razao_valor_peso": 2.090909090909091
+    },
+    {
+      "id": 710,
+      "peso": 9,
+      "valor": 76,
+      "razao_valor_peso": 8.444444444444445
+    },
+    {
+      "id": 711,
+      "peso": 80,
+      "valor": 72,
+      "razao_valor_peso": 0.9
+    },
+    {
+      "id": 712,
+      "peso": 14,
+      "valor": 52,
+      "razao_valor_peso": 3.7142857142857144
+    },
+    {
+      "id": 713,
+      "peso": 11,
+      "valor": 92,
+      "razao_valor_peso": 8.363636363636363
+    },
+    {
+      "id": 714,
+      "peso": 67,
+      "valor": 2,
+      "razao_valor_peso": 0.029850746268656716
+    },
+    {
+      "id": 715,
+      "peso": 16,
+      "valor": 97,
+      "razao_valor_peso": 6.0625
+    },
+    {
+      "id": 716,
+      "peso": 95,
+      "valor": 31,
+      "razao_valor_peso": 0.3263157894736842
+    },
+    {
+      "id": 717,
+      "peso": 40,
+      "valor": 23,
+      "razao_valor_peso": 0.575
+    },
+    {
+      "id": 718,
+      "peso": 64,
+      "valor": 32,
+      "razao_valor_peso": 0.5
+    },
+    {
+      "id": 719,
+      "peso": 14,
+      "valor": 63,
+      "razao_valor_peso": 4.5
+    },
+    {
+      "id": 720,
+      "peso": 16,
+      "valor": 37,
+      "razao_valor_peso": 2.3125
+    },
+    {
+      "id": 721,
+      "peso": 27,
+      "valor": 61,
+      "razao_valor_peso": 2.259259259259259
+    },
+    {
+      "id": 722,
+      "peso": 6,
+      "valor": 71,
+      "razao_valor_peso": 11.833333333333334
+    },
+    {
+      "id": 723,
+      "peso": 83,
+      "valor": 57,
+      "razao_valor_peso": 0.6867469879518072
+    },
+    {
+      "id": 724,
+      "peso": 31,
+      "valor": 26,
+      "razao_valor_peso": 0.8387096774193549
+    },
+    {
+      "id": 725,
+      "peso": 49,
+      "valor": 9,
+      "razao_valor_peso": 0.1836734693877551
+    },
+    {
+      "id": 726,
+      "peso": 8,
+      "valor": 36,
+      "razao_valor_peso": 4.5
+    },
+    {
+      "id": 727,
+      "peso": 59,
+      "valor": 92,
+      "razao_valor_peso": 1.5593220338983051
+    },
+    {
+      "id": 728,
+      "peso": 97,
+      "valor": 72,
+      "razao_valor_peso": 0.7422680412371134
+    },
+    {
+      "id": 729,
+      "peso": 63,
+      "valor": 28,
+      "razao_valor_peso": 0.4444444444444444
+    },
+    {
+      "id": 730,
+      "peso": 18,
+      "valor": 69,
+      "razao_valor_peso": 3.8333333333333335
+    },
+    {
+      "id": 731,
+      "peso": 60,
+      "valor": 32,
+      "razao_valor_peso": 0.5333333333333333
+    },
+    {
+      "id": 732,
+      "peso": 71,
+      "valor": 45,
+      "razao_valor_peso": 0.6338028169014085
+    },
+    {
+      "id": 733,
+      "peso": 76,
+      "valor": 31,
+      "razao_valor_peso": 0.40789473684210525
+    },
+    {
+      "id": 734,
+      "peso": 43,
+      "valor": 4,
+      "razao_valor_peso": 0.09302325581395349
+    },
+    {
+      "id": 735,
+      "peso": 50,
+      "valor": 45,
+      "razao_valor_peso": 0.9
+    },
+    {
+      "id": 736,
+      "peso": 97,
+      "valor": 89,
+      "razao_valor_peso": 0.9175257731958762
+    },
+    {
+      "id": 737,
+      "peso": 51,
+      "valor": 36,
+      "razao_valor_peso": 0.7058823529411765
+    },
+    {
+      "id": 738,
+      "peso": 11,
+      "valor": 46,
+      "razao_valor_peso": 4.181818181818182
+    },
+    {
+      "id": 739,
+      "peso": 38,
+      "valor": 57,
+      "razao_valor_peso": 1.5
+    },
+    {
+      "id": 740,
+      "peso": 43,
+      "valor": 56,
+      "razao_valor_peso": 1.302325581395349
+    },
+    {
+      "id": 741,
+      "peso": 97,
+      "valor": 25,
+      "razao_valor_peso": 0.25773195876288657
+    },
+    {
+      "id": 742,
+      "peso": 35,
+      "valor": 25,
+      "razao_valor_peso": 0.7142857142857143
+    },
+    {
+      "id": 743,
+      "peso": 46,
+      "valor": 59,
+      "razao_valor_peso": 1.2826086956521738
+    },
+    {
+      "id": 744,
+      "peso": 25,
+      "valor": 55,
+      "razao_valor_peso": 2.2
+    },
+    {
+      "id": 745,
+      "peso": 66,
+      "valor": 58,
+      "razao_valor_peso": 0.8787878787878788
+    },
+    {
+      "id": 746,
+      "peso": 92,
+      "valor": 12,
+      "razao_valor_peso": 0.13043478260869565
+    },
+    {
+      "id": 747,
+      "peso": 99,
+      "valor": 80,
+      "razao_valor_peso": 0.8080808080808081
+    },
+    {
+      "id": 748,
+      "peso": 22,
+      "valor": 73,
+      "razao_valor_peso": 3.3181818181818183
+    },
+    {
+      "id": 749,
+      "peso": 87,
+      "valor": 92,
+      "razao_valor_peso": 1.0574712643678161
+    },
+    {
+      "id": 750,
+      "peso": 14,
+      "valor": 48,
+      "razao_valor_peso": 3.4285714285714284
+    },
+    {
+      "id": 751,
+      "peso": 12,
+      "valor": 99,
+      "razao_valor_peso": 8.25
+    },
+    {
+      "id": 752,
+      "peso": 43,
+      "valor": 36,
+      "razao_valor_peso": 0.8372093023255814
+    },
+    {
+      "id": 753,
+      "peso": 61,
+      "valor": 33,
+      "razao_valor_peso": 0.5409836065573771
+    },
+    {
+      "id": 754,
+      "peso": 18,
+      "valor": 66,
+      "razao_valor_peso": 3.6666666666666665
+    },
+    {
+      "id": 755,
+      "peso": 25,
+      "valor": 95,
+      "razao_valor_peso": 3.8
+    },
+    {
+      "id": 756,
+      "peso": 92,
+      "valor": 20,
+      "razao_valor_peso": 0.21739130434782608
+    },
+    {
+      "id": 757,
+      "peso": 45,
+      "valor": 36,
+      "razao_valor_peso": 0.8
+    },
+    {
+      "id": 758,
+      "peso": 48,
+      "valor": 72,
+      "razao_valor_peso": 1.5
+    },
+    {
+      "id": 759,
+      "peso": 48,
+      "valor": 2,
+      "razao_valor_peso": 0.041666666666666664
+    },
+    {
+      "id": 760,
+      "peso": 15,
+      "valor": 88,
+      "razao_valor_peso": 5.866666666666666
+    },
+    {
+      "id": 761,
+      "peso": 50,
+      "valor": 2,
+      "razao_valor_peso": 0.04
+    },
+    {
+      "id": 762,
+      "peso": 89,
+      "valor": 9,
+      "razao_valor_peso": 0.10112359550561797
+    },
+    {
+      "id": 763,
+      "peso": 81,
+      "valor": 65,
+      "razao_valor_peso": 0.8024691358024691
+    },
+    {
+      "id": 764,
+      "peso": 37,
+      "valor": 55,
+      "razao_valor_peso": 1.4864864864864864
+    },
+    {
+      "id": 765,
+      "peso": 64,
+      "valor": 16,
+      "razao_valor_peso": 0.25
+    },
+    {
+      "id": 766,
+      "peso": 51,
+      "valor": 52,
+      "razao_valor_peso": 1.0196078431372548
+    },
+    {
+      "id": 767,
+      "peso": 43,
+      "valor": 37,
+      "razao_valor_peso": 0.8604651162790697
+    },
+    {
+      "id": 768,
+      "peso": 59,
+      "valor": 69,
+      "razao_valor_peso": 1.1694915254237288
+    },
+    {
+      "id": 769,
+      "peso": 38,
+      "valor": 24,
+      "razao_valor_peso": 0.631578947368421
+    },
+    {
+      "id": 770,
+      "peso": 68,
+      "valor": 70,
+      "razao_valor_peso": 1.0294117647058822
+    },
+    {
+      "id": 771,
+      "peso": 68,
+      "valor": 81,
+      "razao_valor_peso": 1.1911764705882353
+    },
+    {
+      "id": 772,
+      "peso": 89,
+      "valor": 12,
+      "razao_valor_peso": 0.1348314606741573
+    },
+    {
+      "id": 773,
+      "peso": 50,
+      "valor": 35,
+      "razao_valor_peso": 0.7
+    },
+    {
+      "id": 774,
+      "peso": 85,
+      "valor": 59,
+      "razao_valor_peso": 0.6941176470588235
+    },
+    {
+      "id": 775,
+      "peso": 24,
+      "valor": 13,
+      "razao_valor_peso": 0.5416666666666666
+    },
+    {
+      "id": 776,
+      "peso": 24,
+      "valor": 60,
+      "razao_valor_peso": 2.5
+    },
+    {
+      "id": 777,
+      "peso": 94,
+      "valor": 93,
+      "razao_valor_peso": 0.9893617021276596
+    },
+    {
+      "id": 778,
+      "peso": 32,
+      "valor": 13,
+      "razao_valor_peso": 0.40625
+    },
+    {
+      "id": 779,
+      "peso": 79,
+      "valor": 47,
+      "razao_valor_peso": 0.5949367088607594
+    },
+    {
+      "id": 780,
+      "peso": 84,
+      "valor": 51,
+      "razao_valor_peso": 0.6071428571428571
+    },
+    {
+      "id": 781,
+      "peso": 16,
+      "valor": 80,
+      "razao_valor_peso": 5.0
+    },
+    {
+      "id": 782,
+      "peso": 69,
+      "valor": 96,
+      "razao_valor_peso": 1.391304347826087
+    },
+    {
+      "id": 783,
+      "peso": 99,
+      "valor": 48,
+      "razao_valor_peso": 0.48484848484848486
+    },
+    {
+      "id": 784,
+      "peso": 91,
+      "valor": 6,
+      "razao_valor_peso": 0.06593406593406594
+    },
+    {
+      "id": 785,
+      "peso": 51,
+      "valor": 58,
+      "razao_valor_peso": 1.1372549019607843
+    },
+    {
+      "id": 786,
+      "peso": 98,
+      "valor": 34,
+      "razao_valor_peso": 0.3469387755102041
+    },
+    {
+      "id": 787,
+      "peso": 72,
+      "valor": 89,
+      "razao_valor_peso": 1.2361111111111112
+    },
+    {
+      "id": 788,
+      "peso": 44,
+      "valor": 31,
+      "razao_valor_peso": 0.7045454545454546
+    },
+    {
+      "id": 789,
+      "peso": 8,
+      "valor": 76,
+      "razao_valor_peso": 9.5
+    },
+    {
+      "id": 790,
+      "peso": 54,
+      "valor": 84,
+      "razao_valor_peso": 1.5555555555555556
+    },
+    {
+      "id": 791,
+      "peso": 18,
+      "valor": 81,
+      "razao_valor_peso": 4.5
+    },
+    {
+      "id": 792,
+      "peso": 44,
+      "valor": 86,
+      "razao_valor_peso": 1.9545454545454546
+    },
+    {
+      "id": 793,
+      "peso": 54,
+      "valor": 33,
+      "razao_valor_peso": 0.6111111111111112
+    },
+    {
+      "id": 794,
+      "peso": 91,
+      "valor": 89,
+      "razao_valor_peso": 0.978021978021978
+    },
+    {
+      "id": 795,
+      "peso": 57,
+      "valor": 74,
+      "razao_valor_peso": 1.2982456140350878
+    },
+    {
+      "id": 796,
+      "peso": 17,
+      "valor": 66,
+      "razao_valor_peso": 3.8823529411764706
+    },
+    {
+      "id": 797,
+      "peso": 24,
+      "valor": 32,
+      "razao_valor_peso": 1.3333333333333333
+    },
+    {
+      "id": 798,
+      "peso": 48,
+      "valor": 19,
+      "razao_valor_peso": 0.3958333333333333
+    },
+    {
+      "id": 799,
+      "peso": 64,
+      "valor": 41,
+      "razao_valor_peso": 0.640625
+    },
+    {
+      "id": 800,
+      "peso": 15,
+      "valor": 43,
+      "razao_valor_peso": 2.8666666666666667
+    },
+    {
+      "id": 801,
+      "peso": 73,
+      "valor": 20,
+      "razao_valor_peso": 0.273972602739726
+    },
+    {
+      "id": 802,
+      "peso": 39,
+      "valor": 29,
+      "razao_valor_peso": 0.7435897435897436
+    },
+    {
+      "id": 803,
+      "peso": 82,
+      "valor": 63,
+      "razao_valor_peso": 0.7682926829268293
+    },
+    {
+      "id": 804,
+      "peso": 58,
+      "valor": 16,
+      "razao_valor_peso": 0.27586206896551724
+    },
+    {
+      "id": 805,
+      "peso": 44,
+      "valor": 95,
+      "razao_valor_peso": 2.159090909090909
+    },
+    {
+      "id": 806,
+      "peso": 63,
+      "valor": 7,
+      "razao_valor_peso": 0.1111111111111111
+    },
+    {
+      "id": 807,
+      "peso": 32,
+      "valor": 23,
+      "razao_valor_peso": 0.71875
+    },
+    {
+      "id": 808,
+      "peso": 39,
+      "valor": 7,
+      "razao_valor_peso": 0.1794871794871795
+    },
+    {
+      "id": 809,
+      "peso": 65,
+      "valor": 97,
+      "razao_valor_peso": 1.4923076923076923
+    },
+    {
+      "id": 810,
+      "peso": 75,
+      "valor": 5,
+      "razao_valor_peso": 0.06666666666666667
+    },
+    {
+      "id": 811,
+      "peso": 32,
+      "valor": 27,
+      "razao_valor_peso": 0.84375
+    },
+    {
+      "id": 812,
+      "peso": 3,
+      "valor": 28,
+      "razao_valor_peso": 9.333333333333334
+    },
+    {
+      "id": 813,
+      "peso": 52,
+      "valor": 99,
+      "razao_valor_peso": 1.9038461538461537
+    },
+    {
+      "id": 814,
+      "peso": 55,
+      "valor": 85,
+      "razao_valor_peso": 1.5454545454545454
+    },
+    {
+      "id": 815,
+      "peso": 41,
+      "valor": 72,
+      "razao_valor_peso": 1.7560975609756098
+    },
+    {
+      "id": 816,
+      "peso": 59,
+      "valor": 85,
+      "razao_valor_peso": 1.4406779661016949
+    },
+    {
+      "id": 817,
+      "peso": 54,
+      "valor": 71,
+      "razao_valor_peso": 1.3148148148148149
+    },
+    {
+      "id": 818,
+      "peso": 33,
+      "valor": 52,
+      "razao_valor_peso": 1.5757575757575757
+    },
+    {
+      "id": 819,
+      "peso": 80,
+      "valor": 95,
+      "razao_valor_peso": 1.1875
+    },
+    {
+      "id": 820,
+      "peso": 67,
+      "valor": 66,
+      "razao_valor_peso": 0.9850746268656716
+    },
+    {
+      "id": 821,
+      "peso": 14,
+      "valor": 77,
+      "razao_valor_peso": 5.5
+    },
+    {
+      "id": 822,
+      "peso": 56,
+      "valor": 45,
+      "razao_valor_peso": 0.8035714285714286
+    },
+    {
+      "id": 823,
+      "peso": 60,
+      "valor": 64,
+      "razao_valor_peso": 1.0666666666666667
+    },
+    {
+      "id": 824,
+      "peso": 61,
+      "valor": 90,
+      "razao_valor_peso": 1.4754098360655739
+    },
+    {
+      "id": 825,
+      "peso": 47,
+      "valor": 40,
+      "razao_valor_peso": 0.851063829787234
+    },
+    {
+      "id": 826,
+      "peso": 67,
+      "valor": 77,
+      "razao_valor_peso": 1.1492537313432836
+    },
+    {
+      "id": 827,
+      "peso": 31,
+      "valor": 49,
+      "razao_valor_peso": 1.5806451612903225
+    },
+    {
+      "id": 828,
+      "peso": 46,
+      "valor": 78,
+      "razao_valor_peso": 1.6956521739130435
+    },
+    {
+      "id": 829,
+      "peso": 37,
+      "valor": 84,
+      "razao_valor_peso": 2.27027027027027
+    },
+    {
+      "id": 830,
+      "peso": 98,
+      "valor": 2,
+      "razao_valor_peso": 0.02040816326530612
+    },
+    {
+      "id": 831,
+      "peso": 81,
+      "valor": 17,
+      "razao_valor_peso": 0.20987654320987653
+    },
+    {
+      "id": 832,
+      "peso": 5,
+      "valor": 67,
+      "razao_valor_peso": 13.4
+    },
+    {
+      "id": 833,
+      "peso": 54,
+      "valor": 64,
+      "razao_valor_peso": 1.1851851851851851
+    },
+    {
+      "id": 834,
+      "peso": 37,
+      "valor": 75,
+      "razao_valor_peso": 2.027027027027027
+    },
+    {
+      "id": 835,
+      "peso": 9,
+      "valor": 93,
+      "razao_valor_peso": 10.333333333333334
+    },
+    {
+      "id": 836,
+      "peso": 9,
+      "valor": 50,
+      "razao_valor_peso": 5.555555555555555
+    },
+    {
+      "id": 837,
+      "peso": 2,
+      "valor": 76,
+      "razao_valor_peso": 38.0
+    },
+    {
+      "id": 838,
+      "peso": 62,
+      "valor": 62,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 839,
+      "peso": 14,
+      "valor": 20,
+      "razao_valor_peso": 1.4285714285714286
+    },
+    {
+      "id": 840,
+      "peso": 76,
+      "valor": 48,
+      "razao_valor_peso": 0.631578947368421
+    },
+    {
+      "id": 841,
+      "peso": 43,
+      "valor": 14,
+      "razao_valor_peso": 0.32558139534883723
+    },
+    {
+      "id": 842,
+      "peso": 89,
+      "valor": 89,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 843,
+      "peso": 12,
+      "valor": 78,
+      "razao_valor_peso": 6.5
+    },
+    {
+      "id": 844,
+      "peso": 88,
+      "valor": 11,
+      "razao_valor_peso": 0.125
+    },
+    {
+      "id": 845,
+      "peso": 83,
+      "valor": 46,
+      "razao_valor_peso": 0.5542168674698795
+    },
+    {
+      "id": 846,
+      "peso": 85,
+      "valor": 47,
+      "razao_valor_peso": 0.5529411764705883
+    },
+    {
+      "id": 847,
+      "peso": 70,
+      "valor": 38,
+      "razao_valor_peso": 0.5428571428571428
+    },
+    {
+      "id": 848,
+      "peso": 70,
+      "valor": 87,
+      "razao_valor_peso": 1.2428571428571429
+    },
+    {
+      "id": 849,
+      "peso": 14,
+      "valor": 41,
+      "razao_valor_peso": 2.9285714285714284
+    },
+    {
+      "id": 850,
+      "peso": 65,
+      "valor": 24,
+      "razao_valor_peso": 0.36923076923076925
+    },
+    {
+      "id": 851,
+      "peso": 12,
+      "valor": 100,
+      "razao_valor_peso": 8.333333333333334
+    },
+    {
+      "id": 852,
+      "peso": 98,
+      "valor": 54,
+      "razao_valor_peso": 0.5510204081632653
+    },
+    {
+      "id": 853,
+      "peso": 26,
+      "valor": 77,
+      "razao_valor_peso": 2.9615384615384617
+    },
+    {
+      "id": 854,
+      "peso": 78,
+      "valor": 63,
+      "razao_valor_peso": 0.8076923076923077
+    },
+    {
+      "id": 855,
+      "peso": 76,
+      "valor": 36,
+      "razao_valor_peso": 0.47368421052631576
+    },
+    {
+      "id": 856,
+      "peso": 25,
+      "valor": 72,
+      "razao_valor_peso": 2.88
+    },
+    {
+      "id": 857,
+      "peso": 73,
+      "valor": 88,
+      "razao_valor_peso": 1.2054794520547945
+    },
+    {
+      "id": 858,
+      "peso": 95,
+      "valor": 91,
+      "razao_valor_peso": 0.9578947368421052
+    },
+    {
+      "id": 859,
+      "peso": 39,
+      "valor": 64,
+      "razao_valor_peso": 1.641025641025641
+    },
+    {
+      "id": 860,
+      "peso": 62,
+      "valor": 26,
+      "razao_valor_peso": 0.41935483870967744
+    },
+    {
+      "id": 861,
+      "peso": 17,
+      "valor": 21,
+      "razao_valor_peso": 1.2352941176470589
+    },
+    {
+      "id": 862,
+      "peso": 28,
+      "valor": 9,
+      "razao_valor_peso": 0.32142857142857145
+    },
+    {
+      "id": 863,
+      "peso": 27,
+      "valor": 22,
+      "razao_valor_peso": 0.8148148148148148
+    },
+    {
+      "id": 864,
+      "peso": 30,
+      "valor": 40,
+      "razao_valor_peso": 1.3333333333333333
+    },
+    {
+      "id": 865,
+      "peso": 8,
+      "valor": 87,
+      "razao_valor_peso": 10.875
+    },
+    {
+      "id": 866,
+      "peso": 34,
+      "valor": 20,
+      "razao_valor_peso": 0.5882352941176471
+    },
+    {
+      "id": 867,
+      "peso": 80,
+      "valor": 7,
+      "razao_valor_peso": 0.0875
+    },
+    {
+      "id": 868,
+      "peso": 51,
+      "valor": 41,
+      "razao_valor_peso": 0.803921568627451
+    },
+    {
+      "id": 869,
+      "peso": 37,
+      "valor": 69,
+      "razao_valor_peso": 1.864864864864865
+    },
+    {
+      "id": 870,
+      "peso": 13,
+      "valor": 57,
+      "razao_valor_peso": 4.384615384615385
+    },
+    {
+      "id": 871,
+      "peso": 55,
+      "valor": 86,
+      "razao_valor_peso": 1.5636363636363637
+    },
+    {
+      "id": 872,
+      "peso": 65,
+      "valor": 25,
+      "razao_valor_peso": 0.38461538461538464
+    },
+    {
+      "id": 873,
+      "peso": 13,
+      "valor": 25,
+      "razao_valor_peso": 1.9230769230769231
+    },
+    {
+      "id": 874,
+      "peso": 20,
+      "valor": 57,
+      "razao_valor_peso": 2.85
+    },
+    {
+      "id": 875,
+      "peso": 81,
+      "valor": 62,
+      "razao_valor_peso": 0.7654320987654321
+    },
+    {
+      "id": 876,
+      "peso": 89,
+      "valor": 25,
+      "razao_valor_peso": 0.2808988764044944
+    },
+    {
+      "id": 877,
+      "peso": 81,
+      "valor": 92,
+      "razao_valor_peso": 1.1358024691358024
+    },
+    {
+      "id": 878,
+      "peso": 23,
+      "valor": 82,
+      "razao_valor_peso": 3.5652173913043477
+    },
+    {
+      "id": 879,
+      "peso": 94,
+      "valor": 76,
+      "razao_valor_peso": 0.8085106382978723
+    },
+    {
+      "id": 880,
+      "peso": 3,
+      "valor": 34,
+      "razao_valor_peso": 11.333333333333334
+    },
+    {
+      "id": 881,
+      "peso": 69,
+      "valor": 65,
+      "razao_valor_peso": 0.9420289855072463
+    },
+    {
+      "id": 882,
+      "peso": 69,
+      "valor": 38,
+      "razao_valor_peso": 0.5507246376811594
+    },
+    {
+      "id": 883,
+      "peso": 28,
+      "valor": 33,
+      "razao_valor_peso": 1.1785714285714286
+    },
+    {
+      "id": 884,
+      "peso": 1,
+      "valor": 75,
+      "razao_valor_peso": 75.0
+    },
+    {
+      "id": 885,
+      "peso": 41,
+      "valor": 100,
+      "razao_valor_peso": 2.4390243902439024
+    },
+    {
+      "id": 886,
+      "peso": 34,
+      "valor": 66,
+      "razao_valor_peso": 1.9411764705882353
+    },
+    {
+      "id": 887,
+      "peso": 60,
+      "valor": 96,
+      "razao_valor_peso": 1.6
+    },
+    {
+      "id": 888,
+      "peso": 55,
+      "valor": 51,
+      "razao_valor_peso": 0.9272727272727272
+    },
+    {
+      "id": 889,
+      "peso": 66,
+      "valor": 75,
+      "razao_valor_peso": 1.1363636363636365
+    },
+    {
+      "id": 890,
+      "peso": 85,
+      "valor": 65,
+      "razao_valor_peso": 0.7647058823529411
+    },
+    {
+      "id": 891,
+      "peso": 67,
+      "valor": 32,
+      "razao_valor_peso": 0.47761194029850745
+    },
+    {
+      "id": 892,
+      "peso": 57,
+      "valor": 89,
+      "razao_valor_peso": 1.5614035087719298
+    },
+    {
+      "id": 893,
+      "peso": 58,
+      "valor": 70,
+      "razao_valor_peso": 1.206896551724138
+    },
+    {
+      "id": 894,
+      "peso": 42,
+      "valor": 78,
+      "razao_valor_peso": 1.8571428571428572
+    },
+    {
+      "id": 895,
+      "peso": 46,
+      "valor": 55,
+      "razao_valor_peso": 1.1956521739130435
+    },
+    {
+      "id": 896,
+      "peso": 70,
+      "valor": 77,
+      "razao_valor_peso": 1.1
+    },
+    {
+      "id": 897,
+      "peso": 55,
+      "valor": 34,
+      "razao_valor_peso": 0.6181818181818182
+    },
+    {
+      "id": 898,
+      "peso": 20,
+      "valor": 58,
+      "razao_valor_peso": 2.9
+    },
+    {
+      "id": 899,
+      "peso": 56,
+      "valor": 56,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 900,
+      "peso": 45,
+      "valor": 75,
+      "razao_valor_peso": 1.6666666666666667
+    },
+    {
+      "id": 901,
+      "peso": 65,
+      "valor": 91,
+      "razao_valor_peso": 1.4
+    },
+    {
+      "id": 902,
+      "peso": 98,
+      "valor": 25,
+      "razao_valor_peso": 0.25510204081632654
+    },
+    {
+      "id": 903,
+      "peso": 12,
+      "valor": 23,
+      "razao_valor_peso": 1.9166666666666667
+    },
+    {
+      "id": 904,
+      "peso": 49,
+      "valor": 90,
+      "razao_valor_peso": 1.836734693877551
+    },
+    {
+      "id": 905,
+      "peso": 90,
+      "valor": 11,
+      "razao_valor_peso": 0.12222222222222222
+    },
+    {
+      "id": 906,
+      "peso": 58,
+      "valor": 20,
+      "razao_valor_peso": 0.3448275862068966
+    },
+    {
+      "id": 907,
+      "peso": 23,
+      "valor": 58,
+      "razao_valor_peso": 2.5217391304347827
+    },
+    {
+      "id": 908,
+      "peso": 79,
+      "valor": 58,
+      "razao_valor_peso": 0.7341772151898734
+    },
+    {
+      "id": 909,
+      "peso": 8,
+      "valor": 23,
+      "razao_valor_peso": 2.875
+    },
+    {
+      "id": 910,
+      "peso": 7,
+      "valor": 88,
+      "razao_valor_peso": 12.571428571428571
+    },
+    {
+      "id": 911,
+      "peso": 50,
+      "valor": 66,
+      "razao_valor_peso": 1.32
+    },
+    {
+      "id": 912,
+      "peso": 31,
+      "valor": 85,
+      "razao_valor_peso": 2.7419354838709675
+    },
+    {
+      "id": 913,
+      "peso": 40,
+      "valor": 89,
+      "razao_valor_peso": 2.225
+    },
+    {
+      "id": 914,
+      "peso": 61,
+      "valor": 82,
+      "razao_valor_peso": 1.3442622950819672
+    },
+    {
+      "id": 915,
+      "peso": 78,
+      "valor": 66,
+      "razao_valor_peso": 0.8461538461538461
+    },
+    {
+      "id": 916,
+      "peso": 87,
+      "valor": 55,
+      "razao_valor_peso": 0.632183908045977
+    },
+    {
+      "id": 917,
+      "peso": 80,
+      "valor": 50,
+      "razao_valor_peso": 0.625
+    },
+    {
+      "id": 918,
+      "peso": 24,
+      "valor": 88,
+      "razao_valor_peso": 3.6666666666666665
+    },
+    {
+      "id": 919,
+      "peso": 23,
+      "valor": 48,
+      "razao_valor_peso": 2.0869565217391304
+    },
+    {
+      "id": 920,
+      "peso": 35,
+      "valor": 91,
+      "razao_valor_peso": 2.6
+    },
+    {
+      "id": 921,
+      "peso": 67,
+      "valor": 70,
+      "razao_valor_peso": 1.044776119402985
+    },
+    {
+      "id": 922,
+      "peso": 77,
+      "valor": 79,
+      "razao_valor_peso": 1.025974025974026
+    },
+    {
+      "id": 923,
+      "peso": 14,
+      "valor": 48,
+      "razao_valor_peso": 3.4285714285714284
+    },
+    {
+      "id": 924,
+      "peso": 15,
+      "valor": 27,
+      "razao_valor_peso": 1.8
+    },
+    {
+      "id": 925,
+      "peso": 15,
+      "valor": 73,
+      "razao_valor_peso": 4.866666666666666
+    },
+    {
+      "id": 926,
+      "peso": 52,
+      "valor": 42,
+      "razao_valor_peso": 0.8076923076923077
+    },
+    {
+      "id": 927,
+      "peso": 32,
+      "valor": 23,
+      "razao_valor_peso": 0.71875
+    },
+    {
+      "id": 928,
+      "peso": 73,
+      "valor": 78,
+      "razao_valor_peso": 1.0684931506849316
+    },
+    {
+      "id": 929,
+      "peso": 56,
+      "valor": 81,
+      "razao_valor_peso": 1.4464285714285714
+    },
+    {
+      "id": 930,
+      "peso": 51,
+      "valor": 52,
+      "razao_valor_peso": 1.0196078431372548
+    },
+    {
+      "id": 931,
+      "peso": 67,
+      "valor": 86,
+      "razao_valor_peso": 1.2835820895522387
+    },
+    {
+      "id": 932,
+      "peso": 86,
+      "valor": 17,
+      "razao_valor_peso": 0.19767441860465115
+    },
+    {
+      "id": 933,
+      "peso": 44,
+      "valor": 49,
+      "razao_valor_peso": 1.1136363636363635
+    },
+    {
+      "id": 934,
+      "peso": 59,
+      "valor": 7,
+      "razao_valor_peso": 0.11864406779661017
+    },
+    {
+      "id": 935,
+      "peso": 5,
+      "valor": 8,
+      "razao_valor_peso": 1.6
+    },
+    {
+      "id": 936,
+      "peso": 92,
+      "valor": 53,
+      "razao_valor_peso": 0.5760869565217391
+    },
+    {
+      "id": 937,
+      "peso": 19,
+      "valor": 10,
+      "razao_valor_peso": 0.5263157894736842
+    },
+    {
+      "id": 938,
+      "peso": 86,
+      "valor": 10,
+      "razao_valor_peso": 0.11627906976744186
+    },
+    {
+      "id": 939,
+      "peso": 76,
+      "valor": 74,
+      "razao_valor_peso": 0.9736842105263158
+    },
+    {
+      "id": 940,
+      "peso": 53,
+      "valor": 3,
+      "razao_valor_peso": 0.05660377358490566
+    },
+    {
+      "id": 941,
+      "peso": 16,
+      "valor": 88,
+      "razao_valor_peso": 5.5
+    },
+    {
+      "id": 942,
+      "peso": 92,
+      "valor": 7,
+      "razao_valor_peso": 0.07608695652173914
+    },
+    {
+      "id": 943,
+      "peso": 35,
+      "valor": 3,
+      "razao_valor_peso": 0.08571428571428572
+    },
+    {
+      "id": 944,
+      "peso": 25,
+      "valor": 11,
+      "razao_valor_peso": 0.44
+    },
+    {
+      "id": 945,
+      "peso": 71,
+      "valor": 69,
+      "razao_valor_peso": 0.971830985915493
+    },
+    {
+      "id": 946,
+      "peso": 31,
+      "valor": 80,
+      "razao_valor_peso": 2.5806451612903225
+    },
+    {
+      "id": 947,
+      "peso": 63,
+      "valor": 86,
+      "razao_valor_peso": 1.3650793650793651
+    },
+    {
+      "id": 948,
+      "peso": 57,
+      "valor": 13,
+      "razao_valor_peso": 0.22807017543859648
+    },
+    {
+      "id": 949,
+      "peso": 29,
+      "valor": 6,
+      "razao_valor_peso": 0.20689655172413793
+    },
+    {
+      "id": 950,
+      "peso": 80,
+      "valor": 99,
+      "razao_valor_peso": 1.2375
+    },
+    {
+      "id": 951,
+      "peso": 43,
+      "valor": 51,
+      "razao_valor_peso": 1.186046511627907
+    },
+    {
+      "id": 952,
+      "peso": 90,
+      "valor": 7,
+      "razao_valor_peso": 0.07777777777777778
+    },
+    {
+      "id": 953,
+      "peso": 82,
+      "valor": 41,
+      "razao_valor_peso": 0.5
+    },
+    {
+      "id": 954,
+      "peso": 83,
+      "valor": 58,
+      "razao_valor_peso": 0.6987951807228916
+    },
+    {
+      "id": 955,
+      "peso": 100,
+      "valor": 66,
+      "razao_valor_peso": 0.66
+    },
+    {
+      "id": 956,
+      "peso": 90,
+      "valor": 59,
+      "razao_valor_peso": 0.6555555555555556
+    },
+    {
+      "id": 957,
+      "peso": 27,
+      "valor": 95,
+      "razao_valor_peso": 3.5185185185185186
+    },
+    {
+      "id": 958,
+      "peso": 25,
+      "valor": 15,
+      "razao_valor_peso": 0.6
+    },
+    {
+      "id": 959,
+      "peso": 86,
+      "valor": 42,
+      "razao_valor_peso": 0.4883720930232558
+    },
+    {
+      "id": 960,
+      "peso": 32,
+      "valor": 13,
+      "razao_valor_peso": 0.40625
+    },
+    {
+      "id": 961,
+      "peso": 4,
+      "valor": 21,
+      "razao_valor_peso": 5.25
+    },
+    {
+      "id": 962,
+      "peso": 5,
+      "valor": 2,
+      "razao_valor_peso": 0.4
+    },
+    {
+      "id": 963,
+      "peso": 29,
+      "valor": 65,
+      "razao_valor_peso": 2.2413793103448274
+    },
+    {
+      "id": 964,
+      "peso": 88,
+      "valor": 9,
+      "razao_valor_peso": 0.10227272727272728
+    },
+    {
+      "id": 965,
+      "peso": 18,
+      "valor": 23,
+      "razao_valor_peso": 1.2777777777777777
+    },
+    {
+      "id": 966,
+      "peso": 5,
+      "valor": 93,
+      "razao_valor_peso": 18.6
+    },
+    {
+      "id": 967,
+      "peso": 18,
+      "valor": 39,
+      "razao_valor_peso": 2.1666666666666665
+    },
+    {
+      "id": 968,
+      "peso": 13,
+      "valor": 45,
+      "razao_valor_peso": 3.4615384615384617
+    },
+    {
+      "id": 969,
+      "peso": 91,
+      "valor": 37,
+      "razao_valor_peso": 0.4065934065934066
+    },
+    {
+      "id": 970,
+      "peso": 72,
+      "valor": 24,
+      "razao_valor_peso": 0.3333333333333333
+    },
+    {
+      "id": 971,
+      "peso": 40,
+      "valor": 46,
+      "razao_valor_peso": 1.15
+    },
+    {
+      "id": 972,
+      "peso": 58,
+      "valor": 79,
+      "razao_valor_peso": 1.3620689655172413
+    },
+    {
+      "id": 973,
+      "peso": 72,
+      "valor": 29,
+      "razao_valor_peso": 0.4027777777777778
+    },
+    {
+      "id": 974,
+      "peso": 66,
+      "valor": 16,
+      "razao_valor_peso": 0.24242424242424243
+    },
+    {
+      "id": 975,
+      "peso": 83,
+      "valor": 49,
+      "razao_valor_peso": 0.5903614457831325
+    },
+    {
+      "id": 976,
+      "peso": 26,
+      "valor": 40,
+      "razao_valor_peso": 1.5384615384615385
+    },
+    {
+      "id": 977,
+      "peso": 25,
+      "valor": 21,
+      "razao_valor_peso": 0.84
+    },
+    {
+      "id": 978,
+      "peso": 69,
+      "valor": 27,
+      "razao_valor_peso": 0.391304347826087
+    },
+    {
+      "id": 979,
+      "peso": 51,
+      "valor": 20,
+      "razao_valor_peso": 0.39215686274509803
+    },
+    {
+      "id": 980,
+      "peso": 10,
+      "valor": 53,
+      "razao_valor_peso": 5.3
+    },
+    {
+      "id": 981,
+      "peso": 59,
+      "valor": 58,
+      "razao_valor_peso": 0.9830508474576272
+    },
+    {
+      "id": 982,
+      "peso": 80,
+      "valor": 55,
+      "razao_valor_peso": 0.6875
+    },
+    {
+      "id": 983,
+      "peso": 85,
+      "valor": 85,
+      "razao_valor_peso": 1.0
+    },
+    {
+      "id": 984,
+      "peso": 69,
+      "valor": 26,
+      "razao_valor_peso": 0.37681159420289856
+    },
+    {
+      "id": 985,
+      "peso": 23,
+      "valor": 71,
+      "razao_valor_peso": 3.0869565217391304
+    },
+    {
+      "id": 986,
+      "peso": 69,
+      "valor": 43,
+      "razao_valor_peso": 0.6231884057971014
+    },
+    {
+      "id": 987,
+      "peso": 97,
+      "valor": 47,
+      "razao_valor_peso": 0.4845360824742268
+    },
+    {
+      "id": 988,
+      "peso": 4,
+      "valor": 46,
+      "razao_valor_peso": 11.5
+    },
+    {
+      "id": 989,
+      "peso": 99,
+      "valor": 91,
+      "razao_valor_peso": 0.9191919191919192
+    },
+    {
+      "id": 990,
+      "peso": 92,
+      "valor": 15,
+      "razao_valor_peso": 0.16304347826086957
+    },
+    {
+      "id": 991,
+      "peso": 47,
+      "valor": 8,
+      "razao_valor_peso": 0.1702127659574468
+    },
+    {
+      "id": 992,
+      "peso": 75,
+      "valor": 24,
+      "razao_valor_peso": 0.32
+    },
+    {
+      "id": 993,
+      "peso": 42,
+      "valor": 24,
+      "razao_valor_peso": 0.5714285714285714
+    },
+    {
+      "id": 994,
+      "peso": 98,
+      "valor": 94,
+      "razao_valor_peso": 0.9591836734693877
+    },
+    {
+      "id": 995,
+      "peso": 6,
+      "valor": 43,
+      "razao_valor_peso": 7.166666666666667
+    },
+    {
+      "id": 996,
+      "peso": 78,
+      "valor": 75,
+      "razao_valor_peso": 0.9615384615384616
+    },
+    {
+      "id": 997,
+      "peso": 53,
+      "valor": 36,
+      "razao_valor_peso": 0.6792452830188679
+    },
+    {
+      "id": 998,
+      "peso": 12,
+      "valor": 57,
+      "razao_valor_peso": 4.75
+    },
+    {
+      "id": 999,
+      "peso": 66,
+      "valor": 59,
+      "razao_valor_peso": 0.8939393939393939
+    },
+    {
+      "id": 1000,
+      "peso": 72,
+      "valor": 14,
+      "razao_valor_peso": 0.19444444444444445
+    }
+  ]
+}
